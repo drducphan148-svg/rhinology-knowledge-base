@@ -1,0 +1,190 @@
+site_name: Rhinology 2nd Edition - Kiến thức Tai Mũi Họng
+site_description: Hệ thống kiến thức Tai Mũi Họng dành cho bác sĩ nội trú - Dịch thuật và biên soạn từ Rhinology 2nd Edition
+site_author: Medical Knowledge Engineer
+site_url: https://rhinology-vn.pages.dev
+
+repo_url: https://github.com/drducphan148-svg/rhinology-knowledge-base
+repo_name: drducphan148-svg/rhinology-knowledge-base
+
+theme:
+  name: material
+  language: vi
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Chuyển sang chế độ tối
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Chuyển sang chế độ sáng
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - navigation.expand
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.tabs.link
+    - content.tooltips
+    - header.autohide
+    - toc.follow
+  font:
+    text: Inter
+    code: JetBrains Mono
+  logo: images/logo.svg
+  favicon: images/favicon.svg
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/drducphan148-svg/rhinology-knowledge-base
+  generator: true
+  analytics:
+    provider: google
+    property: G-XXXXXXXXXX
+  consent:
+    title: Thông báo Cookie
+    description: >-
+      Chúng tôi sử dụng cookie để phân tích và cải thiện trải nghiệm đọc của bạn.
+
+copyright: >
+  &copy; 2024-2026 Phan Đức.
+  CC BY-NC 4.0 — Nội dung giáo dục phi thương mại.
+  Xem https://creativecommons.org/licenses/by-nc/4.0/
+
+plugins:
+  - search:
+      lang:
+        - vi
+        - en
+  - autorefs
+  - git-revision-date-localized:
+      enable_creation_date: true
+      fallback_to_build_date: true
+      enable_git_follow: false
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.critic
+  - pymdownx.caret
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.tilde
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - footnotes
+  - attr_list
+  - md_in_html
+  - def_list
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Trang chủ: index.md
+
+  - "Tuần 1 — Nền tảng: Giải phẫu, Sinh lý, Chẩn đoán":
+    - "Chương 1: Sự phát triển và Giải phẫu Mũi Xoang": chapter-01.md
+    - "Chương 2: Chẩn đoán Hình ảnh Xoang và Nền sọ": chapter-02.md
+    - "Chương 3: Sinh lý Mũi và Xoang": chapter-03.md
+    - "Chương 4: Đo lường Chức năng Mũi": chapter-04.md
+    - "Chương 5: Khứu giác và Vị giác": chapter-05.md
+    - "Chương 6: Viêm mũi Dị ứng": chapter-06.md
+    - "Chương 7: Viêm mũi Không Dị ứng": chapter-07.md
+    - "Chương 8: Nguyên lý Test Dị ứng và Miễn dịch Liệu pháp": chapter-08.md
+    - "Chương 9: Đường thở Hợp nhất và Bệnh lý Hô hấp Dưới": chapter-09.md
+    - "Chương 22: Biểu hiện Mũi Xoang của Bệnh Toàn thân": chapter-22.md
+    - "Chương 25: Khía cạnh Mũi Xoang của Rối loạn Thở khi Ngủ": chapter-25.md
+    - "Chương 26: Đau đầu và Đau mặt": chapter-26.md
+    - "Chương 27: Thủ thuật Phòng khám trong Mũi Xoang": chapter-27.md
+
+  - "Tuần 2 — Viêm Mũi Xoang: Chẩn đoán và Nội khoa":
+    - "Chương 10: Viêm mũi do Virus": chapter-10.md
+    - "Chương 11: Chẩn đoán Viêm Mũi Xoang": chapter-11.md
+    - "Chương 12: Endotype và Sinh phẩm trong VMX Mạn": chapter-12.md
+    - "Chương 13: Ảnh hưởng Sức khỏe của VMX": chapter-13.md
+    - "Chương 14: Yếu tố Căn nguyên trong VMX Mạn": chapter-14.md
+    - "Chương 15: Polyp Mũi": chapter-15.md
+    - "Chương 16: Vi sinh Mũi: từ Khỏe mạnh đến Viêm Xoang": chapter-16.md
+    - "Chương 17: Viêm Mũi Xoang do Nấm": chapter-17.md
+    - "Chương 18: Điều trị Kháng Nhiễm cho VMX": chapter-18.md
+    - "Chương 19: Điều trị Nội khoa VMX Mạn - Kháng Viêm": chapter-19.md
+    - "Chương 20: Tiếp cận VMX Mạn Kháng Trị Nội khoa": chapter-20.md
+    - "Chương 21: VMX Trẻ em": chapter-21.md
+    - "Chương 23: VMX Cấp": chapter-23.md
+    - "Chương 24: Biến chứng của VMX": chapter-24.md
+    - "Chương 28: Vật liệu Sinh học trong Mũi Xoang": chapter-28.md
+
+  - "Tuần 3 — PT Nội Soi Xoang Cơ bản":
+    - "Chương 29: Định vị Phẫu thuật và Hình ảnh trong Mổ": chapter-29.md
+    - "Chương 30: Gây mê trong PT Nội Soi Xoang": chapter-30.md
+    - "Chương 31: Khái niệm PT Nội Soi Xoang Chức năng": chapter-31.md
+    - "Chương 32: Chuẩn bị Trước mổ và Trong mổ": chapter-32.md
+    - "Chương 33: Phẫu thuật Xoang Hàm": chapter-33.md
+    - "Chương 34: Phẫu thuật Xoang Sàng": chapter-34.md
+    - "Chương 35: Phẫu thuật Xoang Bướm": chapter-35.md
+    - "Chương 36: Mở Xoang Trán Nội Soi": chapter-36.md
+    - "Chương 37: Dụng cụ và Thiết bị PT Xoang": chapter-37.md
+    - "Chương 40: Chăm sóc Hậu phẫu và Quản lý Dài hạn": chapter-40.md
+    - "Chương 41: Kết quả Lâm sàng trong Điều trị VMX Mạn": chapter-41.md
+    - "Chương 42: Biến chứng PT Nội Soi Xoang: Phòng ngừa và Xử trí": chapter-42.md
+
+  - "Tuần 4 — PT Nâng cao và U Bướu":
+    - "Chương 38: PT Nội Soi Xoang Chỉnh sửa": chapter-38.md
+    - "Chương 39: Kỹ thuật PT Xoang Trán Nâng cao": chapter-39.md
+    - "Chương 43: Rối loạn Mũi Xoang Bẩm sinh": chapter-43.md
+    - "Chương 44: U Mũi Xoang Lành tính": chapter-44.md
+    - "Chương 45: Tổn thương Xơ-Vôi và Do Răng của Xoang": chapter-45.md
+    - "Chương 46: U Mũi Xoang Ác tính": chapter-46.md
+    - "Chương 47: DCR Nội Soi, Giảm Áp Hốc Mắt, Giảm Áp TK Thị Giác": chapter-47.md
+    - "Chương 48: Đường Tiếp cận Ngoài tới Xoang": chapter-48.md
+    - "Chương 49: Phẫu thuật Vách ngăn và Cuốn Mũi": chapter-49.md
+    - "Chương 50: Điều trị Lệch Vách Ngăn Phức tạp": chapter-50.md
+    - "Chương 51: Thủng Vách Ngăn": chapter-51.md
+    - "Chương 52: Phẫu thuật Van Mũi": chapter-52.md
+    - "Chương 53: Chấn thương Mũi Xoang": chapter-53.md
+    - "Chương 54: Chảy máu Cam": chapter-54.md
+
+  - "Tuần 5 — Nền Sọ và Ứng dụng Mở rộng":
+    - "Chương 55: Giải phẫu Nội Soi Nền Sọ và Cạnh Yên": chapter-55.md
+    - "Chương 56: Bệnh học Vùng Mũi Xoang và Nền Sọ Trước-Giữa": chapter-56.md
+    - "Chương 57: Rò Dịch Não Tủy và Thoát Vị Não Màng Não": chapter-57.md
+    - "Chương 58: Tiếp cận Nội Soi Hố Sọ Trước": chapter-58.md
+    - "Chương 59: Tiếp cận Nội Soi Vùng Yên và Trên Yên": chapter-59.md
+    - "Chương 60: Tiếp cận Nội Soi Đỉnh Đá và Xoang Hang": chapter-60.md
+    - "Chương 61: Tiếp cận Nội Soi Clivus và Hố Sọ Sau": chapter-61.md
+    - "Chương 62: Tiếp cận Nội Soi Hố Chân Bướm-Khẩu Cái và Hố Dưới Thái Dương": chapter-62.md
+    - "Chương 63: Vòm Họng": chapter-63.md
+    - "Chương 64: Ứng dụng Mở rộng của PT Nội Soi Nền Sọ": chapter-64.md
+    - "Chương 65: Tiếp cận Qua Mũi Giải Áp Trước Chỗ Nối Sọ-Cổ": chapter-65.md
+    - "Chương 66: Tiếp cận Nội Soi U Hốc Mắt": chapter-66.md
+    - "Chương 67: Tiếp cận Xuyên Hốc Mắt tới Nền Sọ và Xoang": chapter-67.md
+    - "Chương 68: Tái tạo Nền Sọ Nội Soi": chapter-68.md
+    - "Chương 69: Biến chứng PT Nội Soi Nền Sọ": chapter-69.md
+
+  - "Bảng tra cứu nhanh":
+    - "Bảng thuật ngữ": glossary.md
+    - "Phân loại TNM U Mũi Xoang": tnm-classification.md
+    - "Thang điểm CT Lund-Mackay": lund-mackay-score.md
+    - "Phân độ Polyp Mũi": polyp-grading.md

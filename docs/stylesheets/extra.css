@@ -1,0 +1,119 @@
+/* Extra CSS for Rhinology Knowledge Base */
+
+/* Card grid on index page */
+.grid.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.grid.cards > * {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px;
+  padding: 1rem;
+  background: var(--md-default-bg-color--light);
+  transition: transform 0.2s;
+}
+
+.grid.cards > *:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Improve table readability */
+.md-typeset table:not([class]) {
+  font-size: 0.85rem;
+  border-radius: 4px;
+}
+
+.md-typeset table:not([class]) th {
+  background-color: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+}
+
+/* Better code blocks */
+.md-typeset code {
+  border-radius: 4px;
+  padding: 0.1em 0.3em;
+}
+
+/* Print-friendly */
+@media print {
+  .md-header, .md-footer, .md-sidebar {
+    display: none;
+  }
+  .md-content {
+    margin: 0;
+  }
+}
+
+/* Flowchart text styling */
+.flowchart {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  white-space: pre;
+  overflow-x: auto;
+  padding: 1rem;
+  background: var(--md-code-bg-color);
+  border-radius: 4px;
+}
+
+/* Summary box */
+.summary-box {
+  border-left: 4px solid var(--md-primary-fg-color);
+  padding: 0.5rem 1rem;
+  margin: 1rem 0;
+  background: var(--md-default-bg-color--light);
+  border-radius: 0 4px 4px 0;
+}
+
+.pearls-box {
+  border-left: 4px solid #ffa726;
+  padding: 0.5rem 1rem;
+  margin: 1rem 0;
+  background: var(--md-default-bg-color--light);
+  border-radius: 0 4px 4px 0;
+}
+
+.warning-box {
+  border-left: 4px solid #ef5350;
+  padding: 0.5rem 1rem;
+  margin: 1rem 0;
+  background: var(--md-default-bg-color--light);
+  border-radius: 0 4px 4px 0;
+}
+
+.exam-box {
+  border-left: 4px solid #ab47bc;
+  padding: 0.5rem 1rem;
+  margin: 1rem 0;
+  background: var(--md-default-bg-color--light);
+  border-radius: 0 4px 4px 0;
+}
+
+/* Responsive images */
+.md-typeset img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+/* Admonition customization */
+.md-typeset .admonition {
+  border-radius: 4px;
+}
+
+/* Mobile optimization */
+@media screen and (max-width: 76.1875em) {
+  .md-typeset h1 {
+    font-size: 1.5rem;
+  }
+  .md-typeset h2 {
+    font-size: 1.3rem;
+  }
+  .md-typeset h3 {
+    font-size: 1.1rem;
+  }
+}
