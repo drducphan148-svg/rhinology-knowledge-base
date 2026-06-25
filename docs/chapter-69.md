@@ -19,32 +19,13 @@ Chương này trình bày về **biến chứng pt nội soi nền sọ**, bao g
 ---
 
 
-## Định nghĩa
-
-| Thuật ngữ | Định nghĩa |
-|-----------|------------|
-| | |
-
----
-
-
 ## Sinh lý bệnh
 
-### Nguyên nhân
-
-### Thay đổi mô học và sinh bệnh học
-
-### Thay đổi chức năng
-
-### Triệu chứng
-
-### Biến chứng
-
-
----
-
-
-## Dịch tễ
+??? info "Cơ chế bệnh sinh"
+    - Nguyen nhan: Drill truc tiep vao ICA khi mo xoang buom, boc tach u dinh vao ICA, bipolar/coagulation gan vo ICA, ICA dehiscence (20% dan so)
+    - Vi tri thuong gap: Doan paraclival (thanh ben xoang buom) va parasellar (trong xoang hang)
+    - CN VI: Song thi trong (doi mat) - day de ton thuong nhat trong xoang hang
+    - Mucocele xoang buom: Do tac lo thoat dich xoang - can mo lai
 
 
 ---
@@ -52,13 +33,11 @@ Chương này trình bày về **biến chứng pt nội soi nền sọ**, bao g
 
 ## Biểu hiện lâm sàng
 
-### Triệu chứng
-
-### Khám thực thể
-
-### Nội soi
-
 ### Hình ảnh học
+
+* Mat tham my: Biep mui (saddle nose) sau posterior septectomy rong
+
+* Sau mo CTLP: theo doi sat neu co ro DNT
 
 
 ---
@@ -66,25 +45,17 @@ Chương này trình bày về **biến chứng pt nội soi nền sọ**, bao g
 
 ## Chẩn đoán
 
-### Khai thác bệnh sử
-
-### Khám lâm sàng
-
-### Nội soi
-
-### CT Scan
-
 ### MRI
+
+* Buoc 4: Chong dong (heparin) neu dat stent, theo doi than kinh sat, MRI/CTA kiem tra sau 24-48 gio
+
+* Phoi hop chan doan hinh anh cap cuu (CT/MRI) va hoi chan lien chuyen khoa
 
 ### Xét nghiệm
 
-### Chẩn đoán phân biệt
+* Ro DNT: Bien chung thuong gap nhat (2-25% tuy theo phau thuat). Chan doan beta-2 transferrin. Xu tri: va do bang NSF, dan luu that lung, khang sinh du phong
 
-#### Thường gặp
-
-#### Quan trọng
-
-#### Không được bỏ sót
+* Buoc 3: Chup DSA cap cuu. Dat stent (covered stent) hoac coil ICA. Balloon test occlusion (BTO) neu can that ICA
 
 
 ---
@@ -94,11 +65,17 @@ Chương này trình bày về **biến chứng pt nội soi nền sọ**, bao g
 
 ### Nội khoa
 
-### Ngoại khoa
+* CN VII: Liet mat - steroid, giai ep ong Fallopian
 
-#### Biến chứng
+* Neuromonitoring: SSEP, MEP, BAER, EMG
 
-### Theo dõi
+* Kassam, A. et al. (2009). Endoscopic endonasal skull base surgery: analysis of complications. *J Neurosurg*.
+
+* Gardner, P.A. et al. (2008). Management of carotid artery injury during endonasal skull base surgery. *Neurosurg Focus*.
+
+* Stamm, A. (2017). *Transnasal Endoscopic Skull Base and Brain Surgery*. Thieme.
+
+* Cappabianca, P. et al. (2004). Complications of endoscopic endonasal transsphenoidal surgery. *Neurosurgery*.
 
 
 ---
@@ -109,93 +86,65 @@ Chương này trình bày về **biến chứng pt nội soi nền sọ**, bao g
 ```
 [Tiếp cận Biến chứng PT Nội Soi Nền Sọ]
 │
-├── Triệu chứng lâm sàng
-│   ├── Hỏi bệnh sử chi tiết
-│   └── Nội soi mũi
+├── Chẩn đoán
+│   ├── Lâm sàng: triệu chứng, cơ năng, thực thể
+│   ├── Nội soi: đánh giá vị trí và mức độ
+│   ├── CT scan nền sọ lát mỏng
+│   └── MRI: đánh giá phần mềm, màng não
 │
-├── Cận lâm sàng
-│   ├── CT Scan xoang (nếu cần)
-│   ├── MRI (nếu nghi ngờ biến chứng)
-│   └── Xét nghiệm (dị ứng, vi sinh)
+├── Xác định vị trí
+│   ├── Nội soi +/- thuốc huỳnh quang (fluorescein)
+│   ├── CT cisternography / MRI cisternography
+│   └── Xét nghiệm dịch: beta-2 transferrin, beta-trace
 │
-├── Chẩn đoán xác định
+├── Kế hoạch phẫu thuật
+│   ├── Lựa chọn đường tiếp cận nội soi
+│   ├── Dự kiến mức vá: vạt địa phương / vạt cuống mạch
+│   └── Dẫn lưu thắt lưng (nếu nguy cơ cao)
 │
-└── Điều trị
-    ├── Bước 1: Nội khoa (thuốc, rửa mũi)
-    ├── Bước 2: Ngoại khoa (FESS)
-    └── Bước 3: Theo dõi và tái khám
+├── Xử trí
+│   ├── PT nội soi vá dò / cắt bỏ u
+│   ├── Tái tạo nền sọ: NSF, mỡ, fascia
+│   └── Kiểm soát áp lực nội sọ
+│
+└── Hậu phẫu
+    ├── Theo dõi tái phát: nội soi, beta-2 transferrin
+    ├── Tái khám định kỳ
+    └── Phát hiện và xử trí biến chứng muộn
 ```
-
----
-
-
-## Bảng quan trọng
-
-| Mục | Nội dung |
-|-----|----------|
-| | |
-
----
-
-
-## Clinical Pearls
-
-* - Chuan bi truoc mo la chia khoa thanh cong - danh gia ICA, vi tri u, tinh trang noi tiet
-* - Doppler ultrasound: banh my trong moi ca mo nen so
-* - Dung drill diamond khi den gan ICA - khong dung cutting burr
-* - Nhoi mui qua muc co the gay che ep tieu ban sang (optic nerve compression)
-* - Sau mo CTLP: theo doi sat neu co ro DNT
-* - Giao duc benh nhan: khong tho mui, hat hoi, tap nang trong 6-8 tuan
-
----
-
-
-## Những sai lầm thường gặp
-
-* Chẩn đoán muộn do không nội soi mũi
-* Lạm dụng CT Scan không có chỉ định
-* Điều trị kháng sinh không đủ liều hoặc kháng sinh không phù hợp
-* Không đánh giá các yếu tố căn nguyên (dị ứng, miễn dịch, nấm)
 
 ---
 
 
 ## Điểm thi nội trú
 
-### Cần nhớ
+!!! abstract "Điểm thi nội trú"
 
-* - Chuan bi truoc mo la chia khoa thanh cong - danh gia ICA, vi tri u, tinh trang noi tiet
-* - Doppler ultrasound: banh my trong moi ca mo nen so
-* - Dung drill diamond khi den gan ICA - khong dung cutting burr
-* - Nhoi mui qua muc co the gay che ep tieu ban sang (optic nerve compression)
-* - Sau mo CTLP: theo doi sat neu co ro DNT
+    === "Cần nhớ"
 
-### Hay hỏi
+        - Hieu co che, cach phong ngua va xu tri chay mau dong mach canh
+        - Biet xu tri ton thuong day than kinh so va ro DNT
+        - Nam duoc nguyen tac quan ly hau phau cac bien chung nang
+        - Ty le: 0.5-2% (cao hon trong phau thuat mo rong nen so)
+        - Nguyen nhan: Drill truc tiep vao ICA khi mo xoang buom, boc tach u dinh vao ICA, bipolar/coagulation gan vo ICA, ICA dehiscence (20% dan so)
+        - Vi tri thuong gap: Doan paraclival (thanh ben xoang buom) va parasellar (trong xoang hang)
 
-* Tiêu chuẩn chẩn đoán và phân loại
-* Chỉ định điều trị nội khoa và ngoại khoa
-* Biến chứng và cách xử trí
-
-### Dễ quên
-
-* Các yếu tố căn nguyên hiếm gặp
-* Chẩn đoán phân biệt quan trọng
 
 ---
 
 
 ## One-Page Summary
 
-> **Tóm tắt Chương 69: Biến chứng PT Nội Soi Nền Sọ**
->
-> Chương này bao gồm 0 mục tiêu, 0 bảng tóm tắt, và 6 nội dung lâm sàng quan trọng về biến chứng pt nội soi nền sọ. Điểm trọng tâm: chẩn đoán và điều trị.
+!!! quote "Tóm tắt Chương 69"
+    **Biến chứng PT Nội Soi Nền Sọ** — 0 mục tiêu, 44 nội dung lâm sàng.
+
 
 ---
 
 
 ## Liên kết kiến thức
 
-* Biến chứng PT Nội Soi Nền Sọ → Liên kết với các chương liên quan → Tra cứu chéo
+* Biến chứng PTNS nền sọ → DNT, viêm màng não → Xử trí
 
 ### Liên kết đến các chương
 
@@ -203,7 +152,6 @@ Chương này trình bày về **biến chứng pt nội soi nền sọ**, bao g
 * [Chương 68: Tái tạo nền sọ](chapter-68.md) — Kỹ thuật vá nền sọ
 
 ---
-
 
 
 ---

@@ -12,37 +12,12 @@
 ## Mục tiêu học tập
 
 * Hiểu được các đường tiếp cận nội soi qua mũi đến hố sọ trước: transcribriform, transtuberculum, transplanum
+
 * Nắm được chỉ định phẫu thuật cho từng đường vào
+
 * Mô tả được các mốc giải phẫu và kỹ thuật trong từng thì phẫu thuật
+
 * Biết được biến chứng và biện pháp phòng tránh
-
----
-
-
-## Định nghĩa
-
-| Thuật ngữ | Định nghĩa |
-|-----------|------------|
-| | |
-
----
-
-
-## Sinh lý bệnh
-
-### Nguyên nhân
-
-### Thay đổi mô học và sinh bệnh học
-
-### Thay đổi chức năng
-
-### Triệu chứng
-
-* - **Esthesioneuroblastoma** là u đặc hiệu nhất cho đường transcribriform — Kadish staging quyết định phẫu thuật.
-
-* - Có thể kết hợp nhiều đường vào (module approach) cho u lớn lan tỏa.
-
-### Biến chứng
 
 
 ---
@@ -50,7 +25,22 @@
 
 ## Dịch tễ
 
-* - **Meningioma tuberculum** có kết quả tốt với transplanum/transtuberculum: tỷ lệ cắt toàn bộ 70–85%.
+!!! tip "Dịch tễ học"
+    - Meningioma tuberculum** có kết quả tốt với transplanum/transtuberculum: tỷ lệ cắt toàn bộ 70–85%.
+
+
+---
+
+
+## Sinh lý bệnh
+
+??? info "Cơ chế bệnh sinh"
+    - Tổn thương lành tính xoang trán-sàng gây đau
+    - Mở rộng cửa sổ mũi: Draf III (frontal sinus drill-out) nếu cần
+    - Cắt bỏ niêm mạc hai bên vùng khứu
+    - Cắt cuốn mũi giữa nếu cần
+    - Mở xoang bướm rộng (wide sphenoidotomy)
+    - Cắt bỏ vách ngăn xoang bướm
 
 
 ---
@@ -60,37 +50,29 @@
 
 ### Triệu chứng
 
-### Khám thực thể
+* Esthesioneuroblastoma** (u nguyên bào thần kinh khứu) — chỉ định kinh điển
+
+* Meningioma rãnh khứu** (olfactory groove meningioma)
+
+* U xâm lấn vùng khe khứu
+
+* Mất khứu giác (anosmia) — hầu như không tránh khỏi
+
+* Tổn thương động mạch sàng (nguy cơ chảy máu, tụ máu ổ mắt)
+
+* Chảy máu động mạch thông trước (AComm)
+
+* | Đường vào | Vị trí mở xương | U điển hình | Mất khứu giác |
+
+* | Transcribriform | Cribriform → trước planum | Esthesioneuroblastoma, meningioma rãnh khứu | Có |
 
 ### Nội soi
+
+* #  Tiếp cận Nội soi Hố sọ Trước — Ghi chú Nội trú TMH
 
 ### Hình ảnh học
 
-
----
-
-
-## Chẩn đoán
-
-### Khai thác bệnh sử
-
-### Khám lâm sàng
-
-### Nội soi
-
-### CT Scan
-
-### MRI
-
-### Xét nghiệm
-
-### Chẩn đoán phân biệt
-
-#### Thường gặp
-
-#### Quan trọng
-
-#### Không được bỏ sót
+* Cắt bỏ vách ngăn trước (posterior septectomy) để kênh làm việc rộng
 
 
 ---
@@ -98,13 +80,27 @@
 
 ## Điều trị
 
-### Nội khoa
-
 ### Ngoại khoa
+
+* Mở xương: Dùng diamond drill mở cribriform plate từ trước ra sau
+
+* Cắt động mạch sàng trước và sau (anterior/posterior ethmoidal arteries)
+
+* Rò DNT — cần tái tạo vững chắc
+
+* U tuyến yên mở rộng lên trên có eo thắt (hourglass)
+
+* Mở xương tuberculum từ bờ dưới planum đến sàn yên
+
+* Esthesioneuroblastoma** là u đặc hiệu nhất cho đường transcribriform — Kadish staging quyết định phẫu thuật.
 
 #### Biến chứng
 
-### Theo dõi
+!!! danger "Biến chứng có thể gặp"
+    - Biến chứng đặc trưng**:
+    - Biến chứng**:
+    - Tổn thương chiasm thị giác
+    - Tổn thương cuống tuyến yên (gây đái tháo nhạt)
 
 
 ---
@@ -115,21 +111,31 @@
 ```
 [Tiếp cận Tiếp cận Nội Soi Hố Sọ Trước]
 │
-├── Triệu chứng lâm sàng
-│   ├── Hỏi bệnh sử chi tiết
-│   └── Nội soi mũi
+├── Chẩn đoán
+│   ├── Lâm sàng: triệu chứng, cơ năng, thực thể
+│   ├── Nội soi: đánh giá vị trí và mức độ
+│   ├── CT scan nền sọ lát mỏng
+│   └── MRI: đánh giá phần mềm, màng não
 │
-├── Cận lâm sàng
-│   ├── CT Scan xoang (nếu cần)
-│   ├── MRI (nếu nghi ngờ biến chứng)
-│   └── Xét nghiệm (dị ứng, vi sinh)
+├── Xác định vị trí
+│   ├── Nội soi +/- thuốc huỳnh quang (fluorescein)
+│   ├── CT cisternography / MRI cisternography
+│   └── Xét nghiệm dịch: beta-2 transferrin, beta-trace
 │
-├── Chẩn đoán xác định
+├── Kế hoạch phẫu thuật
+│   ├── Lựa chọn đường tiếp cận nội soi
+│   ├── Dự kiến mức vá: vạt địa phương / vạt cuống mạch
+│   └── Dẫn lưu thắt lưng (nếu nguy cơ cao)
 │
-└── Điều trị
-    ├── Bước 1: Nội khoa (thuốc, rửa mũi)
-    ├── Bước 2: Ngoại khoa (FESS)
-    └── Bước 3: Theo dõi và tái khám
+├── Xử trí
+│   ├── PT nội soi vá dò / cắt bỏ u
+│   ├── Tái tạo nền sọ: NSF, mỡ, fascia
+│   └── Kiểm soát áp lực nội sọ
+│
+└── Hậu phẫu
+    ├── Theo dõi tái phát: nội soi, beta-2 transferrin
+    ├── Tái khám định kỳ
+    └── Phát hiện và xử trí biến chứng muộn
 ```
 
 ---
@@ -149,54 +155,46 @@
 
 ## Clinical Pearls
 
-* - **Không sử dụng đường transcribriform cho u vùng trên yên** vì không thể nhìn tốt được chiasm và ICA.
-* - **Anosmia là chấp nhận được** trong transcribriform — cần tư vấn trước mổ.
-* - **Động mạch sàng trước** nguy hiểm hơn động mạch sàng sau vì dễ co rút vào ổ mắt.
-* - **Lấy u ở vùng chiasm** cần thao tác nhẹ nhàng, tránh dùng bipolar gần chiasm.
-* - **Tạo hình nền sọ** sau transcribriform cần vạt lớn vì khuyết xương rộng.
+!!! tip "Clinical Pearls"
+    - Không sử dụng đường transcribriform cho u vùng trên yên** vì không thể nhìn tốt được chiasm và ICA.
+    - Anosmia là chấp nhận được** trong transcribriform — cần tư vấn trước mổ.
+    - Động mạch sàng trước** nguy hiểm hơn động mạch sàng sau vì dễ co rút vào ổ mắt.
+    - Lấy u ở vùng chiasm** cần thao tác nhẹ nhàng, tránh dùng bipolar gần chiasm.
+    - Tạo hình nền sọ** sau transcribriform cần vạt lớn vì khuyết xương rộng.
 
----
-
-
-## Những sai lầm thường gặp
-
-* Chẩn đoán muộn do không nội soi mũi
-* Lạm dụng CT Scan không có chỉ định
-* Điều trị kháng sinh không đủ liều hoặc kháng sinh không phù hợp
-* Không đánh giá các yếu tố căn nguyên (dị ứng, miễn dịch, nấm)
 
 ---
 
 
 ## Điểm thi nội trú
 
-### Cần nhớ
+!!! abstract "Điểm thi nội trú"
 
-* - **Không sử dụng đường transcribriform cho u vùng trên yên** vì không thể nhìn tốt được chiasm và ICA.
-* - **Anosmia là chấp nhận được** trong transcribriform — cần tư vấn trước mổ.
-* - **Động mạch sàng trước** nguy hiểm hơn động mạch sàng sau vì dễ co rút vào ổ mắt.
-* - **Lấy u ở vùng chiasm** cần thao tác nhẹ nhàng, tránh dùng bipolar gần chiasm.
-* - **Tạo hình nền sọ** sau transcribriform cần vạt lớn vì khuyết xương rộng.
+    === "Cần nhớ"
 
-### Hay hỏi
+        - Không sử dụng đường transcribriform cho u vùng trên yên** vì không thể nhìn tốt được chiasm và ICA.
+        - Anosmia là chấp nhận được** trong transcribriform — cần tư vấn trước mổ.
+        - Động mạch sàng trước** nguy hiểm hơn động mạch sàng sau vì dễ co rút vào ổ mắt.
+        - Lấy u ở vùng chiasm** cần thao tác nhẹ nhàng, tránh dùng bipolar gần chiasm.
+        - Tạo hình nền sọ** sau transcribriform cần vạt lớn vì khuyết xương rộng.
+        - #  Tiếp cận Nội soi Hố sọ Trước — Ghi chú Nội trú TMH
 
-* Tiêu chuẩn chẩn đoán và phân loại
-* Chỉ định điều trị nội khoa và ngoại khoa
-* Biến chứng và cách xử trí
+    === "Hay hỏi"
 
-### Dễ quên
+        - Chỉ định và nguyên tắc điều trị
+        - Biến chứng và cách xử trí
+        - Chỉ định và kỹ thuật phẫu thuật
 
-* Các yếu tố căn nguyên hiếm gặp
-* Chẩn đoán phân biệt quan trọng
 
 ---
 
 
 ## One-Page Summary
 
-> **Tóm tắt Chương 58: Tiếp cận Nội Soi Hố Sọ Trước**
->
-> Chương này bao gồm 4 mục tiêu, 1 bảng tóm tắt, và 8 nội dung lâm sàng quan trọng về tiếp cận nội soi hố sọ trước. Điểm trọng tâm: - hiểu được các đường tiếp cận nội soi qua mũi đến hố sọ trước: transcribriform, transtuberculum, transplanum, - nắm được chỉ định phẫu thuật cho từng đường vào.
+!!! quote "Tóm tắt Chương 58"
+    **Tiếp cận Nội Soi Hố Sọ Trước** — 4 mục tiêu, 42 nội dung lâm sàng.
+    Trọng tâm: - hiểu được các đường tiếp cận nội soi qua mũi đến hố sọ trước: transcribriform, transtuberculum, transplanum, - nắm được chỉ định phẫu thuật cho từng đường vào.
+
 
 ---
 
@@ -215,15 +213,12 @@
 
 ## Câu hỏi tự lượng giá
 
-1. Chỉ định chính của đường vào transcribriform là gì?
-
-2. Phân biệt transtuberculum và transplanum.
-
-3. Biến chứng đặc trưng của transcribriform là gì?
-
-4. Tại sao cần tư vấn mất khứu giác trước mổ cho transcribriform?
-
-5. Kể tên các động mạch cần kiểm soát trong phẫu thuật hố sọ trước.
+??? example "Câu hỏi ôn tập"
+    - 1. Chỉ định chính của đường vào transcribriform là gì?
+    - 2. Phân biệt transtuberculum và transplanum.
+    - 3. Biến chứng đặc trưng của transcribriform là gì?
+    - 4. Tại sao cần tư vấn mất khứu giác trước mổ cho transcribriform?
+    - 5. Kể tên các động mạch cần kiểm soát trong phẫu thuật hố sọ trước.
 
 
 ---
@@ -231,9 +226,9 @@
 
 ## Tài liệu tham khảo
 
-- - Kassam, A. et al. (2008). Expanded endonasal approaches to the anterior cranial fossa. *Neurosurg Focus*.
-- - Stamm, A. (2017). *Transnasal Endoscopic Skull Base and Brain Surgery*. Thieme.
-- - Snyderman, C.H. et al. (2007). Endoscopic skull base surgery. *J Neurooncol*.
+- Kassam, A. et al. (2008). Expanded endonasal approaches to the anterior cranial fossa. *Neurosurg Focus*.
+- Stamm, A. (2017). *Transnasal Endoscopic Skull Base and Brain Surgery*. Thieme.
+- Snyderman, C.H. et al. (2007). Endoscopic skull base surgery. *J Neurooncol*.
 
 
 ---

@@ -12,55 +12,42 @@
 ## Mục tiêu học tập
 
 * Nắm được các phương pháp gây mê: gây mê toàn thân (TTH), gây tê tại chỗ kết hợp an thần.
+
 * Hiểu cơ chế và cách sử dụng thuốc tê co mạch (cocaine, adrenaline, oxymetazoline) trong mổ xoang.
+
 * Kiểm soát huyết áp và giảm chảy máu trong mổ (controlled hypotension).
+
 * Xử trí các chống chỉ định — đặc biệt là thuốc chống đông, tiểu đường, tăng HA.
 
----
-
-
-## Định nghĩa
-
-| Thuật ngữ | Định nghĩa |
-|-----------|------------|
-| | |
 
 ---
 
 
-## Sinh lý bệnh
+## Phân loại
 
-### Nguyên nhân
+=== "Phân loại"
 
-### Thay đổi mô học và sinh bệnh học
+    Chảy máu nhiều là kẻ thù số 1 của phẫu thuật nội soi xoang. Một giọt máu có thể làm mất toàn bộ tầm nhìn.
 
-### Thay đổi chức năng
+    **Các biện pháp:**
 
-### Triệu chứng
+    - **Tư thế bệnh nhân:** đầu nâng cao 15–30°, nghiêng nhẹ về phía mổ.
 
-* - Tránh dùng cocaine ở BN bệnh mạch vành, tiền sử đột quỵ, hoặc đang dùng MAO inhibitors.
+    - **Hạ huyết áp chỉ huy (controlled hypotension):** MAP 60–70 mmHg nếu BN cho phép.
 
-### Biến chứng
+    - Tránh hạ áp quá mức ở người già, bệnh mạch vành, suy thận.
 
+    - **Thuốc co mạch tại chỗ:**
 
----
+    - **Adrenaline** 1:1000 – 1:10,000 thấm bấc coton.
 
+    - **Cocaine** 4–5%: gây tê + co mạch mạnh. Liều tối đa 200mg (≈ 4mL dung dịch 5%). Tránh ở BN có bệnh mạch vành, tăng HA không kiểm soát.
 
-## Dịch tễ
+    - **Oxymetazoline** (Afrin): thay thế an toàn hơn, ít tác dụng phụ tim mạch.
 
+    - **Tetracaine + adrenaline:** thay thế cocaine, ít độc hơn.
 
----
-
-
-## Biểu hiện lâm sàng
-
-### Triệu chứng
-
-### Khám thực thể
-
-### Nội soi
-
-### Hình ảnh học
+    - **Tránh làm tăng áp lực tĩnh mạch:** ho, rặn, PEEP cao, tư thế Trendelenburg.
 
 
 ---
@@ -70,25 +57,9 @@
 
 ### Khai thác bệnh sử
 
-* - Hội chẩn tiền mê (preoperative anesthesia consult) với các BN có: tiền sử tim mạch, tăng HA, rối loạn đông máu, dùng NSAIDs dài ngày.
+* Hội chẩn tiền mê (preoperative anesthesia consult) với các BN có: tiền sử tim mạch, tăng HA, rối loạn đông máu, dùng NSAIDs dài ngày.
 
-### Khám lâm sàng
-
-### Nội soi
-
-### CT Scan
-
-### MRI
-
-### Xét nghiệm
-
-### Chẩn đoán phân biệt
-
-#### Thường gặp
-
-#### Quan trọng
-
-#### Không được bỏ sót
+* Tránh dùng cocaine ở BN bệnh mạch vành, tiền sử đột quỵ, hoặc đang dùng MAO inhibitors.
 
 
 ---
@@ -98,37 +69,39 @@
 
 ### Nội khoa
 
-* - Dùng thuốc: propofol, sevoflurane/desflurane, remifentanil, esmolol, labetalol.
+* Aspirin:** nên ngưng 7–10 ngày trước mổ.
 
-* - **Thuốc co mạch tại chỗ:**
+* Clopidogrel (Plavix):** ngưng 5–7 ngày.
 
-* - **Cocaine** 4–5%: gây tê + co mạch mạnh. Liều tối đa 200mg (≈ 4mL dung dịch 5%). Tránh ở BN có bệnh mạch vành, tăng HA không kiểm soát.
+* Warfarin:** ngưng 3–5 ngày, INR ≤ 1.5 trước mổ. Cân nhắc heparin trong lượng thấp nếu nguy cơ huyết khối cao.
 
-* Chảy máu nhiều là kẻ thù số 1 của phẫu thuật nội soi xoang. Một giọt máu có thể làm mất toàn bộ tầm nhìn.
+* NOAC (rivaroxaban, apixaban, dabigatran):** ngưng 24–48 giờ tùy thuốc và chức năng thận.
 
-* **Các biện pháp:**
+* #  Gây mê trong Phẫu thuật Nội soi Xoang — Ghi chú Nội trú TMH
 
-* - **Tư thế bệnh nhân:** đầu nâng cao 15–30°, nghiêng nhẹ về phía mổ.
+* Gây mê toàn thân (general anesthesia):** tiêu chuẩn vàng cho FESS. Đặt NKQ (ET tube) hoặc thanh quản (LMA). Cần ống RAE (Ring-Adair-Elwyn) ở góc mép miệng để tránh vướng dụng cụ.
 
-* - **Hạ huyết áp chỉ huy (controlled hypotension):** MAP 60–70 mmHg nếu BN cho phép.
+* Gây tê tại chỗ + an thần (local + sedation):** dùng cho các thủ thuật ít xâm lấn, BN có nguy cơ cao với GA. Tuy nhiên ít kiểm soát được chảy máu và hạn chế tầm nhìn.
 
-* - Tránh hạ áp quá mức ở người già, bệnh mạch vành, suy thận.
+* Trường hợp cấp cứu:** hội chẩn với bác sĩ gây mê và tim mạch.
 
-* - **Adrenaline** 1:1000 – 1:10,000 thấm bấc coton.
+* Propofol:** giảm chảy máu — ưu tiên trong duy trì mê.
 
-* - **Oxymetazoline** (Afrin): thay thế an toàn hơn, ít tác dụng phụ tim mạch.
+* Sevoflurane:** giãn mạch nhẹ, dùng phổ biến.
 
-* - **Tetracaine + adrenaline:** thay thế cocaine, ít độc hơn.
+* Remifentanil:** giảm đau mạnh, giúp hạ áp, rút ngắn thời gian hồi tỉnh.
 
-* - **Tránh làm tăng áp lực tĩnh mạch:** ho, rặn, PEEP cao, tư thế Trendelenburg.
+* Ketamine:** làm tăng huyết áp — không ưu tiên trong FESS.
+
+* Nitrous oxide (N₂O):** tránh vì làm căng phồng ruột, dễ gây nôn và tăng áp lực nội sọ.
 
 ### Ngoại khoa
 
-* - Tất cả BN mổ FESS nên được gây mê toàn thân, đặt NKQ, kiểm soát huyết áp và đường thở.
+* Tất cả BN mổ FESS nên được gây mê toàn thân, đặt NKQ, kiểm soát huyết áp và đường thở.
 
-#### Biến chứng
+* Aspirin:** nên ngưng 7–10 ngày trước mổ.
 
-### Theo dõi
+* Warfarin:** ngưng 3–5 ngày, INR ≤ 1.5 trước mổ. Cân nhắc heparin trong lượng thấp nếu nguy cơ huyết khối cao.
 
 
 ---
@@ -139,87 +112,72 @@
 ```
 [Tiếp cận Gây mê trong PT Nội Soi Xoang]
 │
-├── Triệu chứng lâm sàng
-│   ├── Hỏi bệnh sử chi tiết
-│   └── Nội soi mũi
+├── Trước mổ
+│   ├── Đánh giá chỉ định: thất bại nội khoa, biến chứng, u
+│   ├── Chẩn đoán hình ảnh: CT scan xoang, MRI nếu cần
+│   ├── Nội soi: đánh giá chi tiết giải phẫu và bệnh lý
+│   └── Chuẩn bị: corticoid trước mổ, kháng sinh nếu viêm
 │
-├── Cận lâm sàng
-│   ├── CT Scan xoang (nếu cần)
-│   ├── MRI (nếu nghi ngờ biến chứng)
-│   └── Xét nghiệm (dị ứng, vi sinh)
+├── Trong mổ
+│   ├── Thiết lập: navigation, máy cắt, nội soi 0°/30°/45°/70°
+│   ├── Kỹ thuật: bảo tồn niêm mạc, cầm máu cẩn thận
+│   └── Xử trí biến chứng nếu có
 │
-├── Chẩn đoán xác định
+├── Hậu phẫu
+│   ├── Nội soi làm sạch định kỳ
+│   ├── Thuốc: corticoid, kháng sinh, rửa mũi
+│   └── Theo dõi biến chứng: chảy máu, dính, hẹp lỗ thông
 │
-└── Điều trị
-    ├── Bước 1: Nội khoa (thuốc, rửa mũi)
-    ├── Bước 2: Ngoại khoa (FESS)
-    └── Bước 3: Theo dõi và tái khám
+└── Dài hạn
+    ├── Kiểm soát bệnh nền (dị ứng, polyp, asthma)
+    └── Đánh giá kết quả và phát hiện tái phát
 ```
-
----
-
-
-## Bảng quan trọng
-
-| Mục | Nội dung |
-|-----|----------|
-| | |
 
 ---
 
 
 ## Clinical Pearls
 
-* - "The surgeon controls the bleeding, the anesthesiologist controls the surgeon" — tầm nhìn tốt phụ thuộc vào gây mê tốt.
-* - Không dùng cocaine quá 200mg (≈ 4mL dung dịch 5%) để tránh độc tính thần kinh - tim mạch.
-* - Nếu MAP < 60mmHg kéo dài ở BN có bệnh lý mạch máu não — nguy cơ thiếu máu não.
-* - Chỉ dùng thuốc co mạch một bên mũi, chờ 5–10 phút trước khi xử lý bên kia.
-* - Trước khi tiêm adrenaline: hút ngược (aspirate) để tránh tiêm vào mạch máu.
-* - BN đang dùng thuốc chống đông → thảo luận với bác sĩ tim mạch/điều trị trước khi ngưng.
-* - Tất cả BN uống Aspirin dự phòng tim mạch cần được đánh giá nguy cơ - lợi ích.
+!!! tip "Clinical Pearls"
+    - "The surgeon controls the bleeding, the anesthesiologist controls the surgeon" — tầm nhìn tốt phụ thuộc vào gây mê tốt.
+    - Không dùng cocaine quá 200mg (≈ 4mL dung dịch 5%) để tránh độc tính thần kinh - tim mạch.
+    - Nếu MAP < 60mmHg kéo dài ở BN có bệnh lý mạch máu não — nguy cơ thiếu máu não.
+    - Chỉ dùng thuốc co mạch một bên mũi, chờ 5–10 phút trước khi xử lý bên kia.
+    - Trước khi tiêm adrenaline: hút ngược (aspirate) để tránh tiêm vào mạch máu.
+    - BN đang dùng thuốc chống đông → thảo luận với bác sĩ tim mạch/điều trị trước khi ngưng.
+    - Tất cả BN uống Aspirin dự phòng tim mạch cần được đánh giá nguy cơ - lợi ích.
 
----
-
-
-## Những sai lầm thường gặp
-
-* Chẩn đoán muộn do không nội soi mũi
-* Lạm dụng CT Scan không có chỉ định
-* Điều trị kháng sinh không đủ liều hoặc kháng sinh không phù hợp
-* Không đánh giá các yếu tố căn nguyên (dị ứng, miễn dịch, nấm)
 
 ---
 
 
 ## Điểm thi nội trú
 
-### Cần nhớ
+!!! abstract "Điểm thi nội trú"
 
-* - "The surgeon controls the bleeding, the anesthesiologist controls the surgeon" — tầm nhìn tốt phụ thuộc vào gây mê tốt.
-* - Không dùng cocaine quá 200mg (≈ 4mL dung dịch 5%) để tránh độc tính thần kinh - tim mạch.
-* - Nếu MAP < 60mmHg kéo dài ở BN có bệnh lý mạch máu não — nguy cơ thiếu máu não.
-* - Chỉ dùng thuốc co mạch một bên mũi, chờ 5–10 phút trước khi xử lý bên kia.
-* - Trước khi tiêm adrenaline: hút ngược (aspirate) để tránh tiêm vào mạch máu.
+    === "Cần nhớ"
 
-### Hay hỏi
+        - "The surgeon controls the bleeding, the anesthesiologist controls the surgeon" — tầm nhìn tốt phụ thuộc vào gây mê tốt.
+        - Không dùng cocaine quá 200mg (≈ 4mL dung dịch 5%) để tránh độc tính thần kinh - tim mạch.
+        - Nếu MAP < 60mmHg kéo dài ở BN có bệnh lý mạch máu não — nguy cơ thiếu máu não.
+        - Chỉ dùng thuốc co mạch một bên mũi, chờ 5–10 phút trước khi xử lý bên kia.
+        - Trước khi tiêm adrenaline: hút ngược (aspirate) để tránh tiêm vào mạch máu.
+        - BN đang dùng thuốc chống đông → thảo luận với bác sĩ tim mạch/điều trị trước khi ngưng.
 
-* Tiêu chuẩn chẩn đoán và phân loại
-* Chỉ định điều trị nội khoa và ngoại khoa
-* Biến chứng và cách xử trí
+    === "Hay hỏi"
 
-### Dễ quên
+        - Chỉ định và kỹ thuật phẫu thuật
 
-* Các yếu tố căn nguyên hiếm gặp
-* Chẩn đoán phân biệt quan trọng
 
 ---
 
 
 ## One-Page Summary
 
-> **Tóm tắt Chương 30: Gây mê trong PT Nội Soi Xoang**
->
-> Chương này bao gồm 4 mục tiêu, 0 bảng tóm tắt, và 23 nội dung lâm sàng quan trọng về gây mê trong pt nội soi xoang. Điểm trọng tâm: - nắm được các phương pháp gây mê: gây mê toàn thân (tth), gây tê tại chỗ kết hợp an thần., - hiểu cơ chế và cách sử dụng thuốc tê co mạch (cocaine, adrenaline, oxymetazoline) trong mổ xoang..
+!!! quote "Tóm tắt Chương 30"
+    **Gây mê trong PT Nội Soi Xoang** — 4 mục tiêu, 24 nội dung lâm sàng.
+    Trọng tâm: - nắm được các phương pháp gây mê: gây mê toàn thân (tth), gây tê tại chỗ kết hợp an thần., - hiểu cơ chế và cách sử dụng thuốc tê co mạch (cocaine, adrenaline, oxymetazoline) trong mổ xoang..
+
 
 ---
 
@@ -238,15 +196,12 @@
 
 ## Câu hỏi tự lượng giá
 
-1. Liều tối đa cocaine 5% dùng trong mổ là bao nhiêu mL?
-
-2. MAP mục tiêu trong FESS là bao nhiêu? Khi nào không nên hạ áp?
-
-3. Kể tên 3 thuốc co mạch thường dùng nhất trong nội soi xoang. So sánh ưu nhược điểm.
-
-4. Bệnh nhân dùng Rivaroxaban rung nhĩ, cần mổ FESS — xử trí thế nào?
-
-5. Tại sao nitrous oxide (N₂O) không được khuyến cáo trong FESS?
+??? example "Câu hỏi ôn tập"
+    - 1. Liều tối đa cocaine 5% dùng trong mổ là bao nhiêu mL?
+    - 2. MAP mục tiêu trong FESS là bao nhiêu? Khi nào không nên hạ áp?
+    - 3. Kể tên 3 thuốc co mạch thường dùng nhất trong nội soi xoang. So sánh ưu nhược điểm.
+    - 4. Bệnh nhân dùng Rivaroxaban rung nhĩ, cần mổ FESS — xử trí thế nào?
+    - 5. Tại sao nitrous oxide (N₂O) không được khuyến cáo trong FESS?
 
 
 ---
@@ -254,9 +209,9 @@
 
 ## Tài liệu tham khảo
 
-- - Anand VK, et al. Anesthetic considerations in endoscopic sinus surgery. Otolaryngol Clin North Am. 2010.
-- - Wormald PJ. Endoscopic Sinus Surgery: Anatomy, Three-Dimensional Reconstruction, and Surgical Technique. 4th ed. 2018.
-- - Ko MT, et al. Anesthesia for endoscopic sinus surgery. In: Cummings Otolaryngology. 7th ed.
+- Anand VK, et al. Anesthetic considerations in endoscopic sinus surgery. Otolaryngol Clin North Am. 2010.
+- Wormald PJ. Endoscopic Sinus Surgery: Anatomy, Three-Dimensional Reconstruction, and Surgical Technique. 4th ed. 2018.
+- Ko MT, et al. Anesthesia for endoscopic sinus surgery. In: Cummings Otolaryngology. 7th ed.
 
 
 ---

@@ -117,3 +117,49 @@
     font-size: 1.1rem;
   }
 }
+
+/* Knowledge chain / topic navigation */
+.md-typeset .knowledge-chain {
+  border-left: 3px solid var(--md-accent-fg-color);
+  padding: 0.8rem 1.2rem;
+  margin: 1rem 0;
+  background: var(--md-code-bg-color);
+  border-radius: 0 6px 6px 0;
+  font-size: 0.9rem;
+}
+
+.md-typeset .knowledge-chain strong {
+  color: var(--md-accent-fg-color);
+}
+
+/* Algorithm steps - better visual hierarchy */
+.md-typeset ol.algorithm {
+  counter-reset: step;
+  list-style: none;
+  padding-left: 0;
+}
+
+.md-typeset ol.algorithm > li {
+  counter-increment: step;
+  padding: 0.5rem 0.5rem 0.5rem 2.5rem;
+  position: relative;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset ol.algorithm > li::before {
+  content: counter(step);
+  background: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+  font-weight: 700;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 0;
+  top: 0.5rem;
+  font-size: 0.8rem;
+}
+

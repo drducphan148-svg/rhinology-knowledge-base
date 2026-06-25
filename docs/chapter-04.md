@@ -12,41 +12,80 @@
 ## Mục tiêu học tập
 
 * 1. Nắm chỉ định và cách thực hiện các thăm dò chức năng mũi khách quan
+
 * 2. Phân biệt PNIF, rhinomanometry, acoustic rhinometry — ưu/nhược điểm từng phương pháp
+
 * 3. Hiểu giá trị và hạn chế của đo NO mũi và test saccharin
+
 * 4. Ứng dụng các đo lường này trong đánh giá kết quả điều trị
+
 
 ---
 
 
-## Định nghĩa
+## Phân loại
 
-| Thuật ngữ | Định nghĩa |
-|-----------|------------|
-| | |
+=== "Phân loại"
+
+    - **Ưu điểm:** nhanh, rẻ, dễ làm, lặp lại được, có thể tự đo tại nhà
+
+    - **Nhược điểm:** phụ thuộc nỗ lực bệnh nhân, không tách riêng từng bên mũi, thay đổi trong ngày theo chu kỳ mũi
+
+    - **Chỉ định:** theo dõi đáp ứng điều trị viêm mũi dị ứng (VMDƯ), viêm mũi vận mạch, trước/sau phẫu thuật mũi
+
+    - **Phân loại:**
+
+    - Rhinomanometry chủ động trước (Active Anterior Rhinomanometry – AAR): phổ biến nhất
+
+    - Rhinomanometry chủ động sau (Active Posterior Rhinomanometry)
+
+    - **Cách thực hiện (AAR):**
+
+    - Một bên mũi đo, bên kia gắn cảm biến áp suất
+
+    - Đo áp suất trước mũi và lưu lượng dòng khí
+
+    - Lấy giá trị ở áp suất 150 Pa
+
+    - **Giá trị bình thường:** trở lực mũi hai bên <0.25 Pa/cm³/s ở 150 Pa
+
+    - **Phân loại tắc mũi:**
+
+    - Nhẹ: 0.25–0.35 Pa/cm³/s
+
+    - Vừa: 0.35–0.50 Pa/cm³/s
+
+    - Nặng: >0.50 Pa/cm³/s
+
+    - **Ưu điểm:** đo khách quan, tách riêng từng bên, không phụ thuộc nỗ lực
+
+    - **Nhược điểm:** tốn thiết bị, cần kỹ thuật viên, lệ thuộc chu kỳ mũi
+
+    - Volume: thể tích hốc mũi
+
+    - Đoạn mũi trước: MCA1 (van mũi trong), MCA2 (cuốn mũi trước)
+
+    - **Giá trị bình thường:** MCA > 0.4 cm² mỗi bên (van mũi)
+
+    - **Ứng dụng:**
+
+    - Đánh giá tắc mũi trước/sau phẫu thuật mũi (septoplasty, turbinoplasty)
+
+    - Đo kích thước van mũi (nasal valve stenosis)
+
+    - Đánh giá hiệu quả thuốc co mạch (decongestant test)
+
 
 ---
 
 
 ## Sinh lý bệnh
 
-### Nguyên nhân
-
-### Thay đổi mô học và sinh bệnh học
-
-* - **Phân biệt tắc mũi cấu trúc – viêm:** test co mạch
-
-### Thay đổi chức năng
-
-### Triệu chứng
-
-### Biến chứng
-
-
----
-
-
-## Dịch tễ
+??? info "Cơ chế bệnh sinh"
+    - Nguyên lý:** phát sóng âm vào hốc mũi → phân tích phản hồi → vẽ biểu đồ diện tích thiết diện – khoảng cách (MRA – Minimal Cross-sectional Area)
+    - MCA (Minimum Cross-sectional Area): diện tích thiết diện nhỏ nhất (thường ở van mũi)
+    - Đánh giá trước mổ:** rhinomanometry + acoustic rhinometry giúp tiên lượng kết quả phẫu thuật mũi
+    - Theo dõi điều trị:** PNIF hàng ngày có thể dùng theo dõi đáp ứng với thuốc
 
 
 ---
@@ -54,13 +93,13 @@
 
 ## Biểu hiện lâm sàng
 
-### Triệu chứng
-
 ### Khám thực thể
+
+* Phân biệt tắc mũi cấu trúc – viêm:** test co mạch
 
 ### Nội soi
 
-### Hình ảnh học
+* Đặt hạt saccharin dưới nội soi cách cuốn dưới ~1 cm
 
 
 ---
@@ -68,21 +107,9 @@
 
 ## Chẩn đoán
 
-### Khai thác bệnh sử
-
-### Khám lâm sàng
-
-### Nội soi
-
-### CT Scan
-
-### MRI
-
 ### Xét nghiệm
 
-* - **Sàng lọc PCD:** nNO + saccharin test → nNO <100 nL/phút + saccharin >60 phút gợi ý PCD mạnh
-
-### Chẩn đoán phân biệt
+* Sàng lọc PCD:** nNO + saccharin test → nNO <100 nL/phút + saccharin >60 phút gợi ý PCD mạnh
 
 
 ---
@@ -92,15 +119,19 @@
 
 ### Nội khoa
 
-* - **Theo dõi điều trị:** PNIF hàng ngày có thể dùng theo dõi đáp ứng với thuốc
+* Giá trị lâm sàng:** sàng lọc PCD, phân biệt VMDƯ và VKM, theo dõi đáp ứng với corticoid
 
-### Ngoại khoa
+* Chậm (<30 phút):** suy giảm MCC → PCD, hội chứng Kartagener, viêm mũi mạn, hút thuốc
 
-* - **Đánh giá trước mổ:** rhinomanometry + acoustic rhinometry giúp tiên lượng kết quả phẫu thuật mũi
+* Xịt thuốc co mạch (oxymetazoline 0.05%) vào mũi, đợi 10–15 phút → thực hiện PNIF hoặc rhinomanometry
 
-#### Biến chứng
+* Ưu điểm:** đơn giản, rẻ, không xâm lấn
 
-### Theo dõi
+* Nhược điểm:** chủ quan bệnh nhân, không tách riêng từng bên, các yếu tố môi trường
+
+* Dương tính: cải thiện >30% → tắc mũi do viêm, phù nề niêm mạc
+
+* Âm tính: cải thiện <30% → tắc mũi do cấu trúc (lệch vách ngăn, phì đại cuốn cố định)
 
 
 ---
@@ -111,87 +142,68 @@
 ```
 [Tiếp cận Đo lường Chức năng Mũi]
 │
-├── Triệu chứng lâm sàng
-│   ├── Hỏi bệnh sử chi tiết
-│   └── Nội soi mũi
+├── Đánh giá ban đầu
+│   ├── Hỏi bệnh sử và khám lâm sàng
+│   └── Nội soi mũi xoang
 │
 ├── Cận lâm sàng
-│   ├── CT Scan xoang (nếu cần)
-│   ├── MRI (nếu nghi ngờ biến chứng)
-│   └── Xét nghiệm (dị ứng, vi sinh)
+│   ├── CT / MRI nếu cần
 │
-├── Chẩn đoán xác định
+├── Chẩn đoán và phân loại
 │
-└── Điều trị
-    ├── Bước 1: Nội khoa (thuốc, rửa mũi)
-    ├── Bước 2: Ngoại khoa (FESS)
-    └── Bước 3: Theo dõi và tái khám
+├── Điều trị
+│   ├── Nội khoa
+│
+└── Theo dõi và tái khám
 ```
-
----
-
-
-## Bảng quan trọng
-
-| Mục | Nội dung |
-|-----|----------|
-| | |
 
 ---
 
 
 ## Clinical Pearls
 
-* 1. **PNIF là công cụ sàng lọc đơn giản nhất tại giường** — rẻ, nhanh, lặp lại được
-* 2. **Rhinomanometry ở 150 Pa** là tiêu chuẩn quốc tế cho trở lực mũi
-* 3. **Acoustic rhinometry** không giúp đánh giá xoang — chỉ đo hốc mũi
-* 4. **nNO < 100 nL/phút** có độ nhạy rất cao cho PCD
-* 5. **Saccharin test** đơn giản, nhưng không thay thế được sinh thiết lông chuyển
-* 6. **Cần kết hợp nhiều phương pháp** — không có một xét nghiệm đơn lẻ nào đủ
-* 7. **Chu kỳ mũi** gây biến thiên kết quả — nên đo cả hai bên và đo nhiều lần
+!!! tip "Clinical Pearls"
+    - 1. **PNIF là công cụ sàng lọc đơn giản nhất tại giường** — rẻ, nhanh, lặp lại được
+    - 2. **Rhinomanometry ở 150 Pa** là tiêu chuẩn quốc tế cho trở lực mũi
+    - 3. **Acoustic rhinometry** không giúp đánh giá xoang — chỉ đo hốc mũi
+    - 4. **nNO < 100 nL/phút** có độ nhạy rất cao cho PCD
+    - 5. **Saccharin test** đơn giản, nhưng không thay thế được sinh thiết lông chuyển
+    - 6. **Cần kết hợp nhiều phương pháp** — không có một xét nghiệm đơn lẻ nào đủ
+    - 7. **Chu kỳ mũi** gây biến thiên kết quả — nên đo cả hai bên và đo nhiều lần
 
----
-
-
-## Những sai lầm thường gặp
-
-* Chẩn đoán muộn do không nội soi mũi
-* Lạm dụng CT Scan không có chỉ định
-* Điều trị kháng sinh không đủ liều hoặc kháng sinh không phù hợp
-* Không đánh giá các yếu tố căn nguyên (dị ứng, miễn dịch, nấm)
 
 ---
 
 
 ## Điểm thi nội trú
 
-### Cần nhớ
+!!! abstract "Điểm thi nội trú"
 
-* 1. **PNIF là công cụ sàng lọc đơn giản nhất tại giường** — rẻ, nhanh, lặp lại được
-* 2. **Rhinomanometry ở 150 Pa** là tiêu chuẩn quốc tế cho trở lực mũi
-* 3. **Acoustic rhinometry** không giúp đánh giá xoang — chỉ đo hốc mũi
-* 4. **nNO < 100 nL/phút** có độ nhạy rất cao cho PCD
-* 5. **Saccharin test** đơn giản, nhưng không thay thế được sinh thiết lông chuyển
+    === "Cần nhớ"
 
-### Hay hỏi
+        - 1. **PNIF là công cụ sàng lọc đơn giản nhất tại giường** — rẻ, nhanh, lặp lại được
+        - 2. **Rhinomanometry ở 150 Pa** là tiêu chuẩn quốc tế cho trở lực mũi
+        - 3. **Acoustic rhinometry** không giúp đánh giá xoang — chỉ đo hốc mũi
+        - 4. **nNO < 100 nL/phút** có độ nhạy rất cao cho PCD
+        - 5. **Saccharin test** đơn giản, nhưng không thay thế được sinh thiết lông chuyển
+        - 6. **Cần kết hợp nhiều phương pháp** — không có một xét nghiệm đơn lẻ nào đủ
 
-* Tiêu chuẩn chẩn đoán và phân loại
-* Chỉ định điều trị nội khoa và ngoại khoa
-* Biến chứng và cách xử trí
+    === "Hay hỏi"
 
-### Dễ quên
+        - Chỉ định và nguyên tắc điều trị
+        - Các mốc giải phẫu quan trọng
+        - Chỉ định và kỹ thuật phẫu thuật
 
-* Các yếu tố căn nguyên hiếm gặp
-* Chẩn đoán phân biệt quan trọng
 
 ---
 
 
 ## One-Page Summary
 
-> **Tóm tắt Chương 4: Đo lường Chức năng Mũi**
->
-> Chương này bao gồm 4 mục tiêu, 0 bảng tóm tắt, và 12 nội dung lâm sàng quan trọng về đo lường chức năng mũi. Điểm trọng tâm: nắm chỉ định và cách thực hiện các thăm dò chức năng mũi khách quan, phân biệt pnif, rhinomanometry, acoustic rhinometry — ưu/nhược điểm từng phương pháp.
+!!! quote "Tóm tắt Chương 4"
+    **Đo lường Chức năng Mũi** — 4 mục tiêu, 26 nội dung lâm sàng.
+    Trọng tâm: nắm chỉ định và cách thực hiện các thăm dò chức năng mũi khách quan, phân biệt pnif, rhinomanometry, acoustic rhinometry — ưu/nhược điểm từng phương pháp.
+
 
 ---
 
@@ -210,21 +222,15 @@
 
 ## Câu hỏi tự lượng giá
 
-1. **Trắc nghiệm:** Bệnh nhân VXM mạn, nghi PCD. Xét nghiệm sàng lọc đơn giản nào có độ nhạy cao nhất?
-
-- A. PNIF
-
-- B. Rhinomanometry
-
-- C. NO mũi (nNO)
-
-- D. Acoustic rhinometry
-
-- **Đáp án: C**
-
-2. Một bệnh nhân than ngạt mũi sau phẫu thuật mũi. Làm thế nào để phân biệt tắc mũi do cấu trúc hay viêm? Mô tả test thích hợp.
-
-3. So sánh ưu và nhược điểm của PNIF và rhinomanometry trong theo dõi điều trị viêm mũi dị ứng.
+??? example "Câu hỏi ôn tập"
+    - 1. **Trắc nghiệm:** Bệnh nhân VXM mạn, nghi PCD. Xét nghiệm sàng lọc đơn giản nào có độ nhạy cao nhất?
+    - A. PNIF
+    - B. Rhinomanometry
+    - C. NO mũi (nNO)
+    - D. Acoustic rhinometry
+    - Đáp án: C**
+    - 2. Một bệnh nhân than ngạt mũi sau phẫu thuật mũi. Làm thế nào để phân biệt tắc mũi do cấu trúc hay viêm? Mô tả test thích hợp.
+    - 3. So sánh ưu và nhược điểm của PNIF và rhinomanometry trong theo dõi điều trị viêm mũi dị ứng.
 
 
 ---
@@ -232,11 +238,11 @@
 
 ## Tài liệu tham khảo
 
-- - Nathan RA, Eccles R, et al. Objective monitoring of nasal airway function. *J Allergy Clin Immunol*. 2005;115:S414–S419.
-- - Clement PAR, Gordts F. Consensus report on acoustic rhinometry and rhinomanometry. *Rhinology*. 2005;43:169–179.
-- - Lund VJ, Scadding GK. Objective assessment of nasal airflow. *Clin Otolaryngol*. 2001;26:10–21.
-- - Leigh MW, Zariwala MA, Knowles MR. Primary ciliary dyskinesia: improving the diagnostic approach. *Curr Opin Pediatr*. 2009;21:320–325.
-- - Masing H, Laacke R, Leykauf R. Nasal pressure gradient measurement. *Rhinology*. 1974;12:87–96.
+- Nathan RA, Eccles R, et al. Objective monitoring of nasal airway function. *J Allergy Clin Immunol*. 2005;115:S414–S419.
+- Clement PAR, Gordts F. Consensus report on acoustic rhinometry and rhinomanometry. *Rhinology*. 2005;43:169–179.
+- Lund VJ, Scadding GK. Objective assessment of nasal airflow. *Clin Otolaryngol*. 2001;26:10–21.
+- Leigh MW, Zariwala MA, Knowles MR. Primary ciliary dyskinesia: improving the diagnostic approach. *Curr Opin Pediatr*. 2009;21:320–325.
+- Masing H, Laacke R, Leykauf R. Nasal pressure gradient measurement. *Rhinology*. 1974;12:87–96.
 
 
 ---

@@ -12,40 +12,10 @@
 ## Mục tiêu học tập
 
 * Nhận diện lệch vách phức tạp (hình C, S, gai, mỏm vách)
+
 * Nắm kỹ thuật extracorporeal septoplasty
+
 * Hiểu tạo hình vách mở rộng (extended septoplasty) và các kỹ thuật ghép sụn
-
----
-
-
-## Định nghĩa
-
-| Thuật ngữ | Định nghĩa |
-|-----------|------------|
-| | |
-
----
-
-
-## Sinh lý bệnh
-
-### Nguyên nhân
-
-### Thay đổi mô học và sinh bệnh học
-
-### Thay đổi chức năng
-
-### Triệu chứng
-
-* - Gai vách chảy máu tái diễn → cắt bỏ gai + đốt cầm máu
-
-### Biến chứng
-
-
----
-
-
-## Dịch tễ
 
 
 ---
@@ -53,39 +23,97 @@
 
 ## Phân loại
 
-**Phân loại dựa trên hình dạng:**
+=== "Phân loại"
 
-- **Lệch hình chữ C (C-shaped deviation):** lệch vách ra một bên, từ trước ra sau — thường gây nghẹt mũi một bên
+    **Phân loại dựa trên hình dạng:**
 
-- **Lệch hình chữ S (S-shaped deviation):** lệch vách dạng sóng — hai bên đều nghẹt
+    - **Lệch hình chữ C (C-shaped deviation):** lệch vách ra một bên, từ trước ra sau — thường gây nghẹt mũi một bên
 
-- **Lệch kết hợp (mixed):** C + S + gai/mỏm
+    - **Lệch hình chữ S (S-shaped deviation):** lệch vách dạng sóng — hai bên đều nghẹt
 
-**Phân loại dựa trên vị trí:**
+    - **Lệch kết hợp (mixed):** C + S + gai/mỏm
 
-- **Type 1 (Cavernous):** lệch vùng sụn (caudal) — gây mất chống đỡ đầu mũi
+    **Phân loại dựa trên vị trí:**
 
-- **Type 2 (Valvular):** lệch vùng van mũi trong (internal nasal valve)
+    - **Type 1 (Cavernous):** lệch vùng sụn (caudal) — gây mất chống đỡ đầu mũi
 
-- **Type 3 (High):** lệch vùng cao gần sống mũi
+    - **Type 2 (Valvular):** lệch vùng van mũi trong (internal nasal valve)
 
-- **Type 4 (Posterior):** lệch vùng xương (vomer/perpendicular plate)
+    - **Type 3 (High):** lệch vùng cao gần sống mũi
 
-- **Type 5 (Combined):** lệch phối hợp
+    - **Type 4 (Posterior):** lệch vùng xương (vomer/perpendicular plate)
 
-**Gai vách ngăn (Septal Spur):**
+    - **Type 5 (Combined):** lệch phối hợp
 
-- Gai xương hoặc sụn nhọn đâm vào cuốn mũi
+    **Gai vách ngăn (Septal Spur):**
 
-- Gây chảy máu mũi tái diễn, đau đầu (contact point)
+    - Gai xương hoặc sụn nhọn đâm vào cuốn mũi
 
-- Thường ở vùng nối sụn-xương (keystone area)
+    - Gây chảy máu mũi tái diễn, đau đầu (contact point)
 
-**Mỏm vách ngăn (Septal Ridge):**
+    - Thường ở vùng nối sụn-xương (keystone area)
 
-- Mào xương dài ở nền vách — dọc theo mào mũi-xương hàm
+    **Mỏm vách ngăn (Septal Ridge):**
 
-- Gây tắc hoàn toàn đường thở một bên
+    - Mào xương dài ở nền vách — dọc theo mào mũi-xương hàm
+
+    - Gây tắc hoàn toàn đường thở một bên
+
+    - Lệch vách nặng hình C/S không thể chỉnh trong cơ thể
+
+    - Lệch vùng sụn đuôi nặng (caudal deviation > 1 cm)
+
+    - Mất chống đỡ sống mũi
+
+    - Vách ngăn đã mổ nhiều lần với xơ hóa nặng
+
+    - Kết hợp với rhinoplasty
+
+    - Vách ngăn mỏng manh, khâu giữ khó
+
+    - Viêm nhiễm tại chỗ
+
+    - Trẻ em < 16 tuổi (ảnh hưởng phát triển)
+
+    **Kỹ thuật:**
+
+    1. Rạch hemitransfixion hoặc full transfixion
+
+    2. Tách màng đáy hai bên — từ vách sụn xương đến nền sọ
+
+    3. Cắt rời sụn vách khỏi xương lá mía và mảnh đứng xương sàng
+
+    4. Lấy toàn bộ sụn vách ra ngoài (cùng với xương nếu cần)
+
+    5. Chỉnh sụn trên bàn mổ:
+
+    - Rạch sụn theo kỹ thuật "fan-shaped incision"
+
+    - Mài xương gai/mỏm
+
+    - Có thể dùng ghép sụn: ghép chồng (spreader graft) hoặc ghép phiến (onlay)
+
+    6. Ghép lại sụn vào vị trí — cố định bằng chỉ xuyên qua da (transfixion suture) nẹp vách
+
+    7. Khâu niêm mạc, đặt nẹp vách silicon
+
+    **Kết quả:** Cải thiện triệu chứng nghẹt mũi 85-95%. Biến chứng chính là thủng vách (5-10%), tái lệch (3-5%).
+
+    **Cải biên:**
+
+    - **Modified ECS:** cắt rời sụn đuôi và chỉnh sửa, bảo tồn dải sụn phía trước-sống mũi
+
+    - **Door-flap technique:** tạo vạt sụn xoay để chỉnh lệch
+
+
+---
+
+
+## Sinh lý bệnh
+
+??? info "Cơ chế bệnh sinh"
+    - Septal extension graft:** ghép sụn kéo dài vách ngăn về phía trước — chỉnh trụ mũi
+    - Lệch vách + biến dạng mũi ngoài → kết hợp septorhinoplasty
 
 
 ---
@@ -95,37 +123,11 @@
 
 ### Triệu chứng
 
-### Khám thực thể
-
-### Nội soi
+* Gai vách chảy máu tái diễn → cắt bỏ gai + đốt cầm máu
 
 ### Hình ảnh học
 
-
----
-
-
-## Chẩn đoán
-
-### Khai thác bệnh sử
-
-### Khám lâm sàng
-
-### Nội soi
-
-### CT Scan
-
-### MRI
-
-### Xét nghiệm
-
-### Chẩn đoán phân biệt
-
-#### Thường gặp
-
-#### Quan trọng
-
-#### Không được bỏ sót
+* Nguy cơ biến dạng (warping) — kỹ thuật "balanced cross-section" giảm warping
 
 
 ---
@@ -135,25 +137,35 @@
 
 ### Nội khoa
 
-* - Lệch phức tạp (C/S) không thể chỉnh bằng septoplasty thường
+* Lệch phức tạp (C/S) không thể chỉnh bằng septoplasty thường
 
-* - Gai và mỏm xương: cần cắt bỏ xương rộng
+* Gai và mỏm xương: cần cắt bỏ xương rộng
 
-* - Lệch vùng sụn đuôi (caudal): cần chỉnh sụn + cố định chắc
+* Lệch vùng sụn đuôi (caudal): cần chỉnh sụn + cố định chắc
 
-* - Sẹo từ lần mổ trước (revision)
+* Sẹo từ lần mổ trước (revision)
 
-* - Thiếu sụn vách do đã cắt trước đó
+* Thiếu sụn vách do đã cắt trước đó
+
+* Nguyên tắc:** Mở rộng phẫu thuật ra ngoài vách ngăn — chỉnh sửa cả cấu trúc chống đỡ bên ngoài (sống mũi, trụ mũi).
+
+* Chỉ định:**
+
+* Lệch vách + biến dạng sống mũi ngoài cần chỉnh
+
+* Mũi lệch vẹo (deviated nose)
+
+* Mất chống đỡ đầu mũi
+
+* Kỹ thuật:**
+
+* Đường mổ mở (open approach) + septoplasty + osteotomy
+
+* Ghép sụn tự thân (sụn vách, sụn tai, sụn sườn)
 
 ### Ngoại khoa
 
-* - Bệnh nhân lệch vách hình C, đã septoplasty nhưng không cải thiện → nghĩ đến ECS
-
-* - Lệch vách + biến dạng mũi ngoài → kết hợp septorhinoplasty
-
-#### Biến chứng
-
-### Theo dõi
+* Bệnh nhân lệch vách hình C, đã septoplasty nhưng không cải thiện → nghĩ đến ECS
 
 
 ---
@@ -164,85 +176,66 @@
 ```
 [Tiếp cận Điều trị Lệch Vách Ngăn Phức tạp]
 │
-├── Triệu chứng lâm sàng
-│   ├── Hỏi bệnh sử chi tiết
-│   └── Nội soi mũi
+├── Đánh giá ban đầu
+│   ├── Hỏi bệnh sử và khám lâm sàng
+│   └── Nội soi mũi xoang
 │
 ├── Cận lâm sàng
-│   ├── CT Scan xoang (nếu cần)
-│   ├── MRI (nếu nghi ngờ biến chứng)
-│   └── Xét nghiệm (dị ứng, vi sinh)
+│   ├── CT / MRI nếu cần
 │
-├── Chẩn đoán xác định
+├── Chẩn đoán và phân loại
 │
-└── Điều trị
-    ├── Bước 1: Nội khoa (thuốc, rửa mũi)
-    ├── Bước 2: Ngoại khoa (FESS)
-    └── Bước 3: Theo dõi và tái khám
+├── Điều trị
+├── Điều trị
+│   └── Ngoại khoa (nếu thất bại nội khoa)
+└── Theo dõi và tái khám
 ```
-
----
-
-
-## Bảng quan trọng
-
-| Mục | Nội dung |
-|-----|----------|
-| | |
 
 ---
 
 
 ## Clinical Pearls
 
-* - **Extracorporeal septoplasty: cần kinh nghiệm — tỷ lệ thủng vách cao**
-* - **Luôn bảo tồn dải sụn L-strut (1-1,5 cm) phía lưng và trụ mũi**
-* - Lệch vùng caudal: ghép sụn chồng (spreader graft) + cố định chắc
-* - Khi lấy sụn tai: để lại khung vành tai — tránh biến dạng
-* - Sụn sườn: ngâm nước muối 30 phút để giảm warping
+!!! tip "Clinical Pearls"
+    - Extracorporeal septoplasty: cần kinh nghiệm — tỷ lệ thủng vách cao**
+    - Luôn bảo tồn dải sụn L-strut (1-1,5 cm) phía lưng và trụ mũi**
+    - Lệch vùng caudal: ghép sụn chồng (spreader graft) + cố định chắc
+    - Khi lấy sụn tai: để lại khung vành tai — tránh biến dạng
+    - Sụn sườn: ngâm nước muối 30 phút để giảm warping
 
----
-
-
-## Những sai lầm thường gặp
-
-* Chẩn đoán muộn do không nội soi mũi
-* Lạm dụng CT Scan không có chỉ định
-* Điều trị kháng sinh không đủ liều hoặc kháng sinh không phù hợp
-* Không đánh giá các yếu tố căn nguyên (dị ứng, miễn dịch, nấm)
 
 ---
 
 
 ## Điểm thi nội trú
 
-### Cần nhớ
+!!! abstract "Điểm thi nội trú"
 
-* - **Extracorporeal septoplasty: cần kinh nghiệm — tỷ lệ thủng vách cao**
-* - **Luôn bảo tồn dải sụn L-strut (1-1,5 cm) phía lưng và trụ mũi**
-* - Lệch vùng caudal: ghép sụn chồng (spreader graft) + cố định chắc
-* - Khi lấy sụn tai: để lại khung vành tai — tránh biến dạng
-* - Sụn sườn: ngâm nước muối 30 phút để giảm warping
+    === "Cần nhớ"
 
-### Hay hỏi
+        - Extracorporeal septoplasty: cần kinh nghiệm — tỷ lệ thủng vách cao**
+        - Luôn bảo tồn dải sụn L-strut (1-1,5 cm) phía lưng và trụ mũi**
+        - Lệch vùng caudal: ghép sụn chồng (spreader graft) + cố định chắc
+        - Khi lấy sụn tai: để lại khung vành tai — tránh biến dạng
+        - Sụn sườn: ngâm nước muối 30 phút để giảm warping
+        - Dễ uốn — thích hợp cho alar batten graft và spreader graft
 
-* Tiêu chuẩn chẩn đoán và phân loại
-* Chỉ định điều trị nội khoa và ngoại khoa
-* Biến chứng và cách xử trí
+    === "Hay hỏi"
 
-### Dễ quên
+        - Chỉ định và nguyên tắc điều trị
+        - Các mốc giải phẫu quan trọng
+        - Chỉ định và kỹ thuật phẫu thuật
 
-* Các yếu tố căn nguyên hiếm gặp
-* Chẩn đoán phân biệt quan trọng
 
 ---
 
 
 ## One-Page Summary
 
-> **Tóm tắt Chương 50: Điều trị Lệch Vách Ngăn Phức tạp**
->
-> Chương này bao gồm 3 mục tiêu, 0 bảng tóm tắt, và 13 nội dung lâm sàng quan trọng về điều trị lệch vách ngăn phức tạp. Điểm trọng tâm: - nhận diện lệch vách phức tạp (hình c, s, gai, mỏm vách), - nắm kỹ thuật extracorporeal septoplasty.
+!!! quote "Tóm tắt Chương 50"
+    **Điều trị Lệch Vách Ngăn Phức tạp** — 3 mục tiêu, 29 nội dung lâm sàng.
+    Trọng tâm: - nhận diện lệch vách phức tạp (hình c, s, gai, mỏm vách), - nắm kỹ thuật extracorporeal septoplasty.
+
 
 ---
 
@@ -261,15 +254,12 @@
 
 ## Câu hỏi tự lượng giá
 
-1. Phân loại lệch vách phức tạp — cách tiếp cận từng loại
-
-2. Kỹ thuật extracorporeal septoplasty — chỉ định, các bước, biến chứng
-
-3. So sánh ghép sụn vách, sụn tai, sụn sườn — ưu nhược điểm
-
-4. Khi nào cần extended septoplasty thay vì septoplasty đơn thuần?
-
-5. Các loại graft dùng trong chỉnh lệch vách phức tạp
+??? example "Câu hỏi ôn tập"
+    - 1. Phân loại lệch vách phức tạp — cách tiếp cận từng loại
+    - 2. Kỹ thuật extracorporeal septoplasty — chỉ định, các bước, biến chứng
+    - 3. So sánh ghép sụn vách, sụn tai, sụn sườn — ưu nhược điểm
+    - 4. Khi nào cần extended septoplasty thay vì septoplasty đơn thuần?
+    - 5. Các loại graft dùng trong chỉnh lệch vách phức tạp
 
 
 ---
@@ -277,9 +267,9 @@
 
 ## Tài liệu tham khảo
 
-- - Kim DW, Egan KK, McKinney PW. Extracorporeal septoplasty: technique and results. Facial Plast Surg 2021
-- - Most SP. Analysis and treatment of the deviated nose. Otolaryngol Clin North Am 2022
-- - Toriumi DM. Complex septal deviations. In: Rhinoplasty: Craft and Magic. 2021
+- Kim DW, Egan KK, McKinney PW. Extracorporeal septoplasty: technique and results. Facial Plast Surg 2021
+- Most SP. Analysis and treatment of the deviated nose. Otolaryngol Clin North Am 2022
+- Toriumi DM. Complex septal deviations. In: Rhinoplasty: Craft and Magic. 2021
 
 
 ---

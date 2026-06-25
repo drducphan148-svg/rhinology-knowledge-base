@@ -12,40 +12,10 @@
 ## Mục tiêu học tập
 
 * Hiểu giải phẫu van mũi trong (internal nasal valve) và van mũi ngoài (external nasal valve)
+
 * Nhận biết triệu chứng xẹp van mũi
+
 * Nắm kỹ thuật spreader graft, flaring suture, alar batten graft, Cottle maneuver
-
----
-
-
-## Định nghĩa
-
-| Thuật ngữ | Định nghĩa |
-|-----------|------------|
-| | |
-
----
-
-
-## Giải phẫu
-
-**Van mũi trong (Internal Nasal Valve — INV):**
-
-- Là vùng hẹp nhất của đường thở mũi
-
-- Giới hạn: sụn bên trên (upper lateral cartilage — ULC) ở bên ngoài, vách ngăn ở trong, cuốn mũi dưới ở dưới
-
-- Góc van mũi trong bình thường: 10-15°
-
-- Định luật Hagen-Poiseuille: kháng lực đường thở tỷ lệ nghịch với bán kính lũy thừa 4 → hẹp nhỏ gây khó thở nhiều
-
-**Van mũi ngoài (External Nasal Valve — ENV):**
-
-- Là vùng tiền đình mũi
-
-- Giới hạn: trụ mũi (columella), sụn cánh mũi (lower lateral cartilage — LLC), mô mềm tiền đình
-
-- Chức năng: giữ cho cửa mũi không bị xẹp khi hít vào
 
 
 ---
@@ -53,45 +23,33 @@
 
 ## Sinh lý bệnh
 
-### Nguyên nhân
-
-### Thay đổi mô học và sinh bệnh học
-
-### Thay đổi chức năng
-
-### Triệu chứng
-
-* **Triệu chứng:**
-
-* - Nghẹt mũi (một hoặc hai bên) — tăng khi hít mạnh
-
-* - Cảm giác hít vào bị nghẹt ở cửa mũi
-
-* - Bệnh nhân nghẹt mũi, Cottle maneuver (+) → spreader graft
-
-### Biến chứng
+??? info "Cơ chế bệnh sinh"
+    - Bệnh nhân nghẹt mũi, Cottle maneuver (+) → spreader graft
+    - Cánh mũi xẹp khi hít → alar batten graft (sụn tai)
+    - Sau rhinoplasty, mũi xẹp hình chữ V ngược → spreader graft
+    - Cottle maneuver: kéo căng da má ra ngoài (mở rộng van mũi trong) — cải thiện hô hấp → (+) xẹp van mũi
+    - Thử nghiệm nâng cánh mũi (alar lift): dùng đầu tăm bông đỡ cánh mũi lên → cải thiện hô hấp → (+) xẹp van ngoài
+    - Đánh giá cuốn mũi dưới: bù trừ phì đại (compensatory hypertrophy)
+    - Phì đại cuốn mũi dưới
+    - Polyp mũi
+    - Viêm mũi dị ứng/mạn
 
 
 ---
 
 
-## Dịch tễ
+## Giải phẫu
 
-
----
-
-
-## Biểu hiện lâm sàng
-
-### Triệu chứng
-
-### Khám thực thể
-
-* - Cuốn mũi dưới phì đại bẩm sinh
-
-### Nội soi
-
-### Hình ảnh học
+??? info "Giải phẫu liên quan"
+    - Van mũi trong (Internal Nasal Valve — INV):**
+    - Là vùng hẹp nhất của đường thở mũi
+    - Giới hạn: sụn bên trên (upper lateral cartilage — ULC) ở bên ngoài, vách ngăn ở trong, cuốn mũi dưới ở dưới
+    - Góc van mũi trong bình thường: 10-15°
+    - Định luật Hagen-Poiseuille: kháng lực đường thở tỷ lệ nghịch với bán kính lũy thừa 4 → hẹp nhỏ gây khó thở nhiều
+    - Van mũi ngoài (External Nasal Valve — ENV):**
+    - Là vùng tiền đình mũi
+    - Giới hạn: trụ mũi (columella), sụn cánh mũi (lower lateral cartilage — LLC), mô mềm tiền đình
+    - Chức năng: giữ cho cửa mũi không bị xẹp khi hít vào
 
 
 ---
@@ -99,27 +57,21 @@
 
 ## Chẩn đoán
 
-### Khai thác bệnh sử
-
 ### Khám lâm sàng
 
-* **Khám lâm sàng:**
+* Khám lâm sàng:**
 
 ### Nội soi
 
-* - Nội soi mũi trước: quan sát góc INV, độ cứng LLC, sẹo
-
-### CT Scan
-
-### MRI
+* Nội soi mũi trước: quan sát góc INV, độ cứng LLC, sẹo
 
 ### Xét nghiệm
 
-* - Test này có độ nhạy cao nhưng độ đặc hiệu thấp
+* Test này có độ nhạy cao nhưng độ đặc hiệu thấp
 
 ### Chẩn đoán phân biệt
 
-* **Chẩn đoán phân biệt:**
+* Chẩn đoán phân biệt:**
 
 
 ---
@@ -129,95 +81,113 @@
 
 ### Nội khoa
 
-* **Chỉ định:**
+* #  52 Surgery of the Nasal Valve — Ghi chú Nội trú TMH
 
-* - Hẹp van mũi trong (INV)
+* Sau phẫu thuật: rhinoplasty (cắt bỏ quá nhiều sụn), septoplasty (mất chống đỡ)
 
-* - Sau rhinoplasty: mũi bị xẹp (inverted-V deformity)
+* Chấn thương: gãy xương chính mũi, sẹo co kéo
 
-* - Lệch vách vùng lưng — kết hợp chỉnh vách
+* Lão hóa: mất độ đàn hồi sụn, yếu cơ giãn mũi (dilator naris)
 
-* **Kỹ thuật:**
+* Liệt mặt: mất trương lực cơ vùng mũi
 
-* - Đường mổ mở (open approach) — qua đường rạch chữ V ngược (inverted-V/transcolumellar incision)
+* Triệu chứng:**
 
-* - Bộc lộ ULC và sụn vách
+* Nghẹt mũi (một hoặc hai bên) — tăng khi hít mạnh
 
-* - Lấy sụn ghép: sụn vách (ưu tiên) — kích thước 3-4 mm × 15-25 mm
+* Ngủ ngáy, khó thở khi gắng sức
 
-* - Đặt ghép dọc theo mặt lưng vách ngăn, giữa vách ngăn và ULC
+* Cảm giác hít vào bị nghẹt ở cửa mũi
 
-* - Khâu cố định ghép với ULC (nylon 5-0, 6-0)
+* Phải nâng cánh mũi (Cottle maneuver) để thở dễ hơn
 
-* - Có thể ghép một bên hoặc hai bên
+* #### 1. Spreader Graft
 
-* **Biến chứng:**
+* Chỉ định:**
 
-* - Ghép lệch, lộ ghép
+* Hẹp van mũi trong (INV)
 
-* - Biến dạng sống mũi
+* Sau rhinoplasty: mũi bị xẹp (inverted-V deformity)
 
-* - Nhiễm trùng (hiếm)
+* Lệch vách vùng lưng — kết hợp chỉnh vách
 
-* - Tụ máu
+* Kỹ thuật:**
 
-* **Kết quả:** Cải thiện hô hấp 85-95%.
+* Đường mổ mở (open approach) — qua đường rạch chữ V ngược (inverted-V/transcolumellar incision)
 
-* **Chỉ định:** Hẹp INV do góc INV quá nhỏ, ULC bị xẹp vào trong.
+* Bộc lộ ULC và sụn vách
 
-* - Open approach
+* Lấy sụn ghép: sụn vách (ưu tiên) — kích thước 3-4 mm × 15-25 mm
 
-* - Xác định điểm nối ULC-LLC
+* Đặt ghép dọc theo mặt lưng vách ngăn, giữa vách ngăn và ULC
 
-* - Khâu một mũi nylon 5-0 từ ULC bên này sang ULC bên kia — xuyên qua vách ngăn
+* Khâu cố định ghép với ULC (nylon 5-0, 6-0)
 
-* - Khi thắt chỉ, ULC được kéo ra ngoài → mở rộng góc INV
+* Có thể ghép một bên hoặc hai bên
 
-* - Có thể làm thêm mũi thứ hai nếu cần
+* Biến chứng:**
 
-* **Lưu ý:** Chỉ nên dùng khi INV hẹp đơn thuần — không thay thế spreader graft.
+* Ghép lệch, lộ ghép
 
-* - Xẹp van mũi ngoài (ENV) — cánh mũi mềm yếu, xẹp khi hít vào
+* Biến dạng sống mũi
 
-* - Sẹo co kéo vùng cánh mũi
+* Nhiễm trùng (hiếm)
 
-* - Đường mổ mở hoặc kín (endonasal)
+* Tụ máu
 
-* - Xác định vùng suy yếu nhất của cánh mũi (lateral crus của LLC)
+* Kết quả:** Cải thiện hô hấp 85-95%.
 
-* - Lấy sụn ghép: sụn tai (concha) thường dùng nhất — dễ uốn, dễ lấy; sụn sườn (dùng khi cần ghép lớn)
+* #### 2. Flaring Suture (Khâu xòe — khâu mở rộng)
 
-* - Đặt ghép trên bề mặt LLC (hoặc dưới) — kéo dài ra ngoài vùng suy yếu
+* Chỉ định:** Hẹp INV do góc INV quá nhỏ, ULC bị xẹp vào trong.
 
-* - Khâu cố định ghép với LLC
+* Open approach
 
-* **Kích thước ghép:** 15-25 mm × 5-8 mm.
+* Xác định điểm nối ULC-LLC
 
-* **Kết quả:** Cải thiện hô hấp 80-90%.
+* Khâu một mũi nylon 5-0 từ ULC bên này sang ULC bên kia — xuyên qua vách ngăn
 
-* **Chỉ định:** Xẹp bờ cánh mũi (alar rim collapse) — ENV hẹp do bờ cánh mũi mềm.
+* Khi thắt chỉ, ULC được kéo ra ngoài → mở rộng góc INV
 
-* **Kỹ thuật:** Ghép sụn mảnh dọc theo bờ cánh mũi — tăng cường chống đỡ.
+* Có thể làm thêm mũi thứ hai nếu cần
 
-* - **Butterfly graft:** ghép sụn tai hình cánh bướm ở vùng góc INV — vừa nâng đỡ ULC vừa không gây biến dạng
+* Lưu ý:** Chỉ nên dùng khi INV hẹp đơn thuần — không thay thế spreader graft.
 
-* - **Lateral crural strut graft:** ghép sụn dưới sụn cánh mũi — kéo dài và làm cứng cánh mũi
+* #### 3. Alar Batten Graft
 
-* - **Septal extension graft:** ghép kéo dài vách ngăn — chống đỡ trụ mũi và ENV
+* Xẹp van mũi ngoài (ENV) — cánh mũi mềm yếu, xẹp khi hít vào
 
-* - **Suspension suture:** khâu treo ULC vào màng xương ổ mắt (hiếm dùng)
+* Sẹo co kéo vùng cánh mũi
 
-### Ngoại khoa
+* Đường mổ mở hoặc kín (endonasal)
 
-* - Sau phẫu thuật: rhinoplasty (cắt bỏ quá nhiều sụn), septoplasty (mất chống đỡ)
+* Xác định vùng suy yếu nhất của cánh mũi (lateral crus của LLC)
 
-#### Chỉ định
+* Lấy sụn ghép: sụn tai (concha) thường dùng nhất — dễ uốn, dễ lấy; sụn sườn (dùng khi cần ghép lớn)
 
-#### Chống chỉ định
+* Đặt ghép trên bề mặt LLC (hoặc dưới) — kéo dài ra ngoài vùng suy yếu
 
-#### Biến chứng
+* Khâu cố định ghép với LLC
 
-### Theo dõi
+* Kích thước ghép:** 15-25 mm × 5-8 mm.
+
+* Kết quả:** Cải thiện hô hấp 80-90%.
+
+* #### 4. Alar Rim Graft
+
+* Chỉ định:** Xẹp bờ cánh mũi (alar rim collapse) — ENV hẹp do bờ cánh mũi mềm.
+
+* Kỹ thuật:** Ghép sụn mảnh dọc theo bờ cánh mũi — tăng cường chống đỡ.
+
+* #### 5. Kỹ thuật hỗ trợ khác
+
+* Butterfly graft:** ghép sụn tai hình cánh bướm ở vùng góc INV — vừa nâng đỡ ULC vừa không gây biến dạng
+
+* Lateral crural strut graft:** ghép sụn dưới sụn cánh mũi — kéo dài và làm cứng cánh mũi
+
+* Septal extension graft:** ghép kéo dài vách ngăn — chống đỡ trụ mũi và ENV
+
+* Suspension suture:** khâu treo ULC vào màng xương ổ mắt (hiếm dùng)
 
 
 ---
@@ -228,21 +198,17 @@
 ```
 [Tiếp cận Phẫu thuật Van Mũi]
 │
-├── Triệu chứng lâm sàng
-│   ├── Hỏi bệnh sử chi tiết
-│   └── Nội soi mũi
-│
-├── Cận lâm sàng
-│   ├── CT Scan xoang (nếu cần)
-│   ├── MRI (nếu nghi ngờ biến chứng)
-│   └── Xét nghiệm (dị ứng, vi sinh)
+├── Đánh giá ban đầu
+│   ├── Hỏi bệnh sử và khám lâm sàng
+│   └── Nội soi mũi xoang
 │
 ├── Chẩn đoán xác định
+├── Chẩn đoán và phân loại
 │
-└── Điều trị
-    ├── Bước 1: Nội khoa (thuốc, rửa mũi)
-    ├── Bước 2: Ngoại khoa (FESS)
-    └── Bước 3: Theo dõi và tái khám
+├── Điều trị
+├── Điều trị
+│   └── Ngoại khoa (nếu thất bại nội khoa)
+└── Theo dõi và tái khám
 ```
 
 ---
@@ -264,54 +230,46 @@
 
 ## Clinical Pearls
 
-* - **Cottle maneuver (+) là dấu hiệu kinh điển của xẹp van mũi trong**
-* - Spreader graft: ghép đủ dày — quá mỏng sẽ không hiệu quả
-* - Alar batten graft: sụn tai là vật liệu tốt — dễ lấy, độ đàn hồi phù hợp
-* - Flaring suture: đơn giản, ít xâm lấn nhưng chỉ hiệu quả cho INV góc nhỏ
-* - Bệnh nhân xẹp van mũi thường đã có septoplasty — đánh giá kỹ trước mổ
+!!! tip "Clinical Pearls"
+    - Cottle maneuver (+) là dấu hiệu kinh điển của xẹp van mũi trong**
+    - Spreader graft: ghép đủ dày — quá mỏng sẽ không hiệu quả
+    - Alar batten graft: sụn tai là vật liệu tốt — dễ lấy, độ đàn hồi phù hợp
+    - Flaring suture: đơn giản, ít xâm lấn nhưng chỉ hiệu quả cho INV góc nhỏ
+    - Bệnh nhân xẹp van mũi thường đã có septoplasty — đánh giá kỹ trước mổ
 
----
-
-
-## Những sai lầm thường gặp
-
-* Chẩn đoán muộn do không nội soi mũi
-* Lạm dụng CT Scan không có chỉ định
-* Điều trị kháng sinh không đủ liều hoặc kháng sinh không phù hợp
-* Không đánh giá các yếu tố căn nguyên (dị ứng, miễn dịch, nấm)
 
 ---
 
 
 ## Điểm thi nội trú
 
-### Cần nhớ
+!!! abstract "Điểm thi nội trú"
 
-* - **Cottle maneuver (+) là dấu hiệu kinh điển của xẹp van mũi trong**
-* - Spreader graft: ghép đủ dày — quá mỏng sẽ không hiệu quả
-* - Alar batten graft: sụn tai là vật liệu tốt — dễ lấy, độ đàn hồi phù hợp
-* - Flaring suture: đơn giản, ít xâm lấn nhưng chỉ hiệu quả cho INV góc nhỏ
-* - Bệnh nhân xẹp van mũi thường đã có septoplasty — đánh giá kỹ trước mổ
+    === "Cần nhớ"
 
-### Hay hỏi
+        - Cottle maneuver (+) là dấu hiệu kinh điển của xẹp van mũi trong**
+        - Spreader graft: ghép đủ dày — quá mỏng sẽ không hiệu quả
+        - Alar batten graft: sụn tai là vật liệu tốt — dễ lấy, độ đàn hồi phù hợp
+        - Flaring suture: đơn giản, ít xâm lấn nhưng chỉ hiệu quả cho INV góc nhỏ
+        - Bệnh nhân xẹp van mũi thường đã có septoplasty — đánh giá kỹ trước mổ
+        - Bệnh nhân nghẹt mũi, Cottle maneuver (+) → spreader graft
 
-* Tiêu chuẩn chẩn đoán và phân loại
-* Chỉ định điều trị nội khoa và ngoại khoa
-* Biến chứng và cách xử trí
+    === "Hay hỏi"
 
-### Dễ quên
+        - Chỉ định và nguyên tắc điều trị
+        - Biến chứng và cách xử trí
+        - Chỉ định và kỹ thuật phẫu thuật
 
-* Các yếu tố căn nguyên hiếm gặp
-* Chẩn đoán phân biệt quan trọng
 
 ---
 
 
 ## One-Page Summary
 
-> **Tóm tắt Chương 52: Phẫu thuật Van Mũi**
->
-> Chương này bao gồm 3 mục tiêu, 1 bảng tóm tắt, và 64 nội dung lâm sàng quan trọng về phẫu thuật van mũi. Điểm trọng tâm: - hiểu giải phẫu van mũi trong (internal nasal valve) và van mũi ngoài (external nasal valve), - nhận biết triệu chứng xẹp van mũi.
+!!! quote "Tóm tắt Chương 52"
+    **Phẫu thuật Van Mũi** — 3 mục tiêu, 65 nội dung lâm sàng.
+    Trọng tâm: - hiểu giải phẫu van mũi trong (internal nasal valve) và van mũi ngoài (external nasal valve), - nhận biết triệu chứng xẹp van mũi.
+
 
 ---
 
@@ -330,15 +288,12 @@
 
 ## Câu hỏi tự lượng giá
 
-1. Giải phẫu van mũi trong và ngoài — mốc giải phẫu, góc bình thường
-
-2. Cottle maneuver — cách làm, ý nghĩa, giá trị chẩn đoán
-
-3. Spreader graft — chỉ định, kỹ thuật, biến chứng
-
-4. Alar batten graft — chỉ định, vật liệu ghép, kỹ thuật
-
-5. Phân biệt spreader graft vs flaring suture vs butterfly graft
+??? example "Câu hỏi ôn tập"
+    - 1. Giải phẫu van mũi trong và ngoài — mốc giải phẫu, góc bình thường
+    - 2. Cottle maneuver — cách làm, ý nghĩa, giá trị chẩn đoán
+    - 3. Spreader graft — chỉ định, kỹ thuật, biến chứng
+    - 4. Alar batten graft — chỉ định, vật liệu ghép, kỹ thuật
+    - 5. Phân biệt spreader graft vs flaring suture vs butterfly graft
 
 
 ---
@@ -346,10 +301,10 @@
 
 ## Tài liệu tham khảo
 
-- - Sheen JH. Spreader graft: a method of treating the nasal valve. Plast Reconstr Surg 1984
-- - Toriumi DM. Surgery of the nasal valve. In: Rhinoplasty: Craft and Magic. 2021
-- - Ricci JA, Chike-Obi CJ. Alar batten graft for nasal valve repair. Facial Plast Surg 2022
-- - Wexler DB. Nasal valve repair: contemporary approach. Otolaryngol Clin North Am 2021
+- Sheen JH. Spreader graft: a method of treating the nasal valve. Plast Reconstr Surg 1984
+- Toriumi DM. Surgery of the nasal valve. In: Rhinoplasty: Craft and Magic. 2021
+- Ricci JA, Chike-Obi CJ. Alar batten graft for nasal valve repair. Facial Plast Surg 2022
+- Wexler DB. Nasal valve repair: contemporary approach. Otolaryngol Clin North Am 2021
 
 
 ---

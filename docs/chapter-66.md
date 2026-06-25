@@ -12,51 +12,38 @@
 ## Mục tiêu học tập
 
 * Mô tả giải phẫu nội soi của ổ mắt và các đường tiếp cận
+
 * Nắm được chỉ định giải ép và lấy u ổ mắt qua nội soi mũi
+
 * Hiểu được hạn chế và biến chứng của đường vào nội soi ổ mắt
+
 * Biết quản lý u thần kinh thị (optic nerve tumors) qua nội soi
 
----
-
-
-## Định nghĩa
-
-| Thuật ngữ | Định nghĩa |
-|-----------|------------|
-| | |
 
 ---
 
 
-## Giải phẫu
+## Phân loại
 
-- **Thành trong ổ mắt (Medial orbital wall)**:
+=== "Phân loại"
 
-- Xương lệ (Lacrimal bone)
+    - Thường gặp ở trẻ em (< 10 tuổi), liên quan Neurofibromatosis type 1 (NF1)
 
-- Mảnh ổ mắt của xương sàng (Lamina papyracea) — rất mỏng (< 0.5 mm)
+    - Triệu chứng: Giảm thị lực, lồi mắt trục, rung giật nhãn cầu
 
-- Mảnh ổ mắt của xương bướm — thành sau ổ mắt
+    - Xử trí: Theo dõi (NF1 thường ổn định), hóa trị (nếu tiến triển), xạ trị
 
-- **Thành dưới ổ mắt (Orbital floor)**: Xương hàm trên và xương khẩu cái, tạo thành sàn ổ mắt
+    - Phẫu thuật: Chỉ khi mất thị lực hoàn toàn và u đe dọa thần kinh thị lành hoặc gây chèn ép nặng (thường mở sọ, không qua nội soi)
 
-- **Đỉnh ổ mắt (Orbital apex)**: Phần hẹp nhất ở sau, chứa:
+    - **Optic nerve sheath meningioma (ONSM)**:
 
-- Ống thị giác (Optic canal): Chứa dây thị (CN II) và động mạch mắt
+    - Thường gặp ở phụ nữ trung niên
 
-- Khe ổ mắt trên (Superior orbital fissure - SOF): CN III, IV, V1, VI, TM mắt trên
+    - Triệu chứng: Giảm thị lực, phù gai thị, shunt mạch máu
 
-- Khe ổ mắt dưới (Inferior orbital fissure - IOF): V2, TM mắt dưới
+    - Xử trí: Xạ trị (stereotactic RT) là chính — phẫu thuật ít khi chỉ định
 
-- **Các mốc trên nội soi mũi**:
-
-- Lamina papyracea (mảnh giấy) — thành mỏng, dễ phá, thông với xoang sàng
-
-- ĐM sàng trước và sau — mốc ngang mức trần ổ mắt
-
-- Ống lệ-mũi (Nasolacrimal duct) — thành trước
-
-- Optic nerve prominence — lồi ở thành ngoài xoang bướm
+    - Tiếp cận nội soi: Giải ép ống thị giác trong ONSM để cứu thị lực (có tranh cãi)
 
 
 ---
@@ -64,71 +51,38 @@
 
 ## Sinh lý bệnh
 
-### Nguyên nhân
-
-### Thay đổi mô học và sinh bệnh học
-
-* - Viêm giả u (Idiopathic orbital inflammatory disease)
-
-* - Viêm xương nền sọ chèn ép
-
-* - **U lympho/viêm giả u**: Sinh thiết nội soi là phương pháp an toàn, ít xâm lấn.
-
-### Thay đổi chức năng
-
-### Triệu chứng
-
-* - U lympho ổ mắt
-
-* - Cắt u từng phần hoặc toàn bộ (nếu dễ tách)
-
-* - U gần thần kinh thị ở phía trên hoặc ngoài — không an toàn
-
-* - U chảy máu nhiều (cavernous hemangioma lớn) — cần can thiệp nội mạch trước
-
-### Biến chứng
-
-* - **Giải ép ổ mắt (Orbital decompression)**:
-
-* - U ổ mắt lành tính gây lồi mắt
-
-* - Chấn thương ổ mắt gây chèn ép
-
-* - **Sinh thiết u ổ mắt**:
-
-* - **Lấy u ổ mắt** (chọn lọc):
-
-* - U máu hang (Cavernous hemangioma) — vùng trong-dưới ổ mắt
-
-* - Schwannoma / Neurofibroma vùng đỉnh ổ mắt
-
-* - Lấy toàn bộ lamina papyracea (bộc lộ màng ổ mắt — periorbita)
-
-* - Xẻ màng ổ mắt dọc (sparing CN và mạch máu)
-
-* - Mở sàn ổ mắt (qua xoang hàm) — giải ép xuống xoang hàm
-
-* - Mỡ ổ mắt sẽ sa vào xoang — tạo thể tích
-
-* - **Biến chứng**: Song thị (tạm thời/thường trực), tụ máu ổ mắt, tổn thương lệ đạo
-
-* - **Vào qua xoang sàng — thành trong ổ mắt**:
-
-* - Đẩy mỡ ổ mắt — bộc lộ u
-
-* - **Đi vào đỉnh ổ mắt (Orbital apex)**:
-
-* - U ở đỉnh ổ mắt (lateral portion) cần đường ngoài
-
-* - **Bệnh Basedow**: Giải ép thành trong + sàn ổ mắt qua nội soi là lựa chọn đầu tay hiện nay.
-
-* - **U máu hang ổ mắt**: Có thể cắt toàn bộ qua nội soi nếu u ở vùng trong-dưới ổ mắt.
+??? info "Cơ chế bệnh sinh"
+    - Sinh thiết u ổ mắt**:
+    - Viêm giả u (Idiopathic orbital inflammatory disease)
+    - Viêm xương nền sọ chèn ép
+    - Mở rộng xoang hàm (maxillary antrostomy) + mở sàng (ethmoidectomy)
+    - Mở sàn ổ mắt (qua xoang hàm) — giải ép xuống xoang hàm
+    - Mỡ ổ mắt sẽ sa vào xoang — tạo thể tích
+    - Vào qua xoang sàng — thành trong ổ mắt**:
+    - Cầm máa kỹ, không pack mũi quá chặt
+    - U lympho/viêm giả u**: Sinh thiết nội soi là phương pháp an toàn, ít xâm lấn.
 
 
 ---
 
 
-## Dịch tễ
+## Giải phẫu
+
+??? info "Giải phẫu liên quan"
+    - Thành trong ổ mắt (Medial orbital wall)**:
+    - Xương lệ (Lacrimal bone)
+    - Mảnh ổ mắt của xương sàng (Lamina papyracea) — rất mỏng (< 0.5 mm)
+    - Mảnh ổ mắt của xương bướm — thành sau ổ mắt
+    - Thành dưới ổ mắt (Orbital floor)**: Xương hàm trên và xương khẩu cái, tạo thành sàn ổ mắt
+    - Đỉnh ổ mắt (Orbital apex)**: Phần hẹp nhất ở sau, chứa:
+    - Ống thị giác (Optic canal): Chứa dây thị (CN II) và động mạch mắt
+    - Khe ổ mắt trên (Superior orbital fissure - SOF): CN III, IV, V1, VI, TM mắt trên
+    - Khe ổ mắt dưới (Inferior orbital fissure - IOF): V2, TM mắt dưới
+    - Các mốc trên nội soi mũi**:
+    - Lamina papyracea (mảnh giấy) — thành mỏng, dễ phá, thông với xoang sàng
+    - ĐM sàng trước và sau — mốc ngang mức trần ổ mắt
+    - Ống lệ-mũi (Nasolacrimal duct) — thành trước
+    - Optic nerve prominence — lồi ở thành ngoài xoang bướm
 
 
 ---
@@ -138,17 +92,23 @@
 
 ### Triệu chứng
 
-### Khám thực thể
+* U chảy máu nhiều (cavernous hemangioma lớn) — cần can thiệp nội mạch trước
 
 ### Nội soi
 
+* #  Tiếp cận Nội soi U Ổ Mắt — Ghi chú Nội trú TMH
+
+* Bệnh Basedow**: Giải ép thành trong + sàn ổ mắt qua nội soi là lựa chọn đầu tay hiện nay.
+
+* U máu hang ổ mắt**: Có thể cắt toàn bộ qua nội soi nếu u ở vùng trong-dưới ổ mắt.
+
 ### Hình ảnh học
 
-* - Mở rộng xoang hàm (maxillary antrostomy) + mở sàng (ethmoidectomy)
+* #### b. Lấy u nội ổ mắt (Intraorbital tumor resection)
 
-* - Xác định vị trí u trên MRI (so với CN II, mạch mắt, cơ trực)
+* Xác định vị trí u trên MRI (so với CN II, mạch mắt, cơ trực)
 
-* - **Chấn thương ống thị giác**: Mở ống thị giác giải ép nếu thị lực giảm dần và có viền xương chèn ép trên CT.
+* Chấn thương ống thị giác**: Mở ống thị giác giải ép nếu thị lực giảm dần và có viền xương chèn ép trên CT.
 
 
 ---
@@ -156,25 +116,13 @@
 
 ## Chẩn đoán
 
-### Khai thác bệnh sử
-
-### Khám lâm sàng
-
-### Nội soi
-
-### CT Scan
-
-### MRI
-
 ### Xét nghiệm
 
-### Chẩn đoán phân biệt
+* U máu hang (Cavernous hemangioma) — vùng trong-dưới ổ mắt
 
-#### Thường gặp
+* Xẻ màng ổ mắt dọc (sparing CN và mạch máu)
 
-#### Quan trọng
-
-#### Không được bỏ sót
+* Biến chứng**: Song thị (tạm thời/thường trực), tụ máu ổ mắt, tổn thương lệ đạo
 
 
 ---
@@ -182,25 +130,17 @@
 
 ## Điều trị
 
-### Nội khoa
-
 ### Ngoại khoa
 
-* - Mở lamina papyracea rộng
+* Chỉ định**: Bệnh Basedow, lồi mắt
 
-* - Cần mở ống thị giác nếu u ở đỉnh
+* Mở lamina papyracea rộng
 
-* - U lớn > 3–4 cm — nguy cơ lồi mắt sau mổ và chèn ép lâu dài
+* Cắt u từng phần hoặc toàn bộ (nếu dễ tách)
 
-#### Chỉ định
+* Cần mở ống thị giác nếu u ở đỉnh
 
-* - **Chỉ định**: Bệnh Basedow, lồi mắt
-
-#### Chống chỉ định
-
-#### Biến chứng
-
-### Theo dõi
+* U lớn > 3–4 cm — nguy cơ lồi mắt sau mổ và chèn ép lâu dài
 
 
 ---
@@ -211,86 +151,78 @@
 ```
 [Tiếp cận Tiếp cận Nội Soi U Hốc Mắt]
 │
-├── Triệu chứng lâm sàng
-│   ├── Hỏi bệnh sử chi tiết
-│   └── Nội soi mũi
+├── Chẩn đoán
+│   ├── Lâm sàng: triệu chứng, cơ năng, thực thể
+│   ├── Nội soi: đánh giá vị trí và mức độ
+│   ├── CT scan nền sọ lát mỏng
+│   └── MRI: đánh giá phần mềm, màng não
 │
-├── Cận lâm sàng
-│   ├── CT Scan xoang (nếu cần)
-│   ├── MRI (nếu nghi ngờ biến chứng)
-│   └── Xét nghiệm (dị ứng, vi sinh)
+├── Xác định vị trí
+│   ├── Nội soi +/- thuốc huỳnh quang (fluorescein)
+│   ├── CT cisternography / MRI cisternography
+│   └── Xét nghiệm dịch: beta-2 transferrin, beta-trace
 │
-├── Chẩn đoán xác định
+├── Kế hoạch phẫu thuật
+│   ├── Lựa chọn đường tiếp cận nội soi
+│   ├── Dự kiến mức vá: vạt địa phương / vạt cuống mạch
+│   └── Dẫn lưu thắt lưng (nếu nguy cơ cao)
 │
-└── Điều trị
-    ├── Bước 1: Nội khoa (thuốc, rửa mũi)
-    ├── Bước 2: Ngoại khoa (FESS)
-    └── Bước 3: Theo dõi và tái khám
+├── Xử trí
+│   ├── PT nội soi vá dò / cắt bỏ u
+│   ├── Tái tạo nền sọ: NSF, mỡ, fascia
+│   └── Kiểm soát áp lực nội sọ
+│
+└── Hậu phẫu
+    ├── Theo dõi tái phát: nội soi, beta-2 transferrin
+    ├── Tái khám định kỳ
+    └── Phát hiện và xử trí biến chứng muộn
 ```
-
----
-
-
-## Bảng quan trọng
-
-| Mục | Nội dung |
-|-----|----------|
-| | |
 
 ---
 
 
 ## Clinical Pearls
 
-* - **Lamina papyracea là cửa ngõ** vào ổ mắt từ nội soi mũi.
-* - **Bảo vệ cơ trực trong** khi xẻ màng ổ mắt.
-* - **Không đốt điện gần** CN II và ĐM mắt.
-* - **Dùng nước muối lạnh và adrenalin** để giảm chảy máu mỡ ổ mắt.
-* - **Liên hệ nhãn khoa** trước và sau mổ (thị trường, thị lực, song thị).
-* - **Tụ máu ổ mắt** sau mổ là cấp cứu — mở ổ mắt giải ép ngay.
+!!! tip "Clinical Pearls"
+    - Lamina papyracea là cửa ngõ** vào ổ mắt từ nội soi mũi.
+    - Bảo vệ cơ trực trong** khi xẻ màng ổ mắt.
+    - Không đốt điện gần** CN II và ĐM mắt.
+    - Dùng nước muối lạnh và adrenalin** để giảm chảy máu mỡ ổ mắt.
+    - Liên hệ nhãn khoa** trước và sau mổ (thị trường, thị lực, song thị).
+    - Tụ máu ổ mắt** sau mổ là cấp cứu — mở ổ mắt giải ép ngay.
 
----
-
-
-## Những sai lầm thường gặp
-
-* Chẩn đoán muộn do không nội soi mũi
-* Lạm dụng CT Scan không có chỉ định
-* Điều trị kháng sinh không đủ liều hoặc kháng sinh không phù hợp
-* Không đánh giá các yếu tố căn nguyên (dị ứng, miễn dịch, nấm)
 
 ---
 
 
 ## Điểm thi nội trú
 
-### Cần nhớ
+!!! abstract "Điểm thi nội trú"
 
-* - **Lamina papyracea là cửa ngõ** vào ổ mắt từ nội soi mũi.
-* - **Bảo vệ cơ trực trong** khi xẻ màng ổ mắt.
-* - **Không đốt điện gần** CN II và ĐM mắt.
-* - **Dùng nước muối lạnh và adrenalin** để giảm chảy máu mỡ ổ mắt.
-* - **Liên hệ nhãn khoa** trước và sau mổ (thị trường, thị lực, song thị).
+    === "Cần nhớ"
 
-### Hay hỏi
+        - Lamina papyracea là cửa ngõ** vào ổ mắt từ nội soi mũi.
+        - Bảo vệ cơ trực trong** khi xẻ màng ổ mắt.
+        - Không đốt điện gần** CN II và ĐM mắt.
+        - Dùng nước muối lạnh và adrenalin** để giảm chảy máu mỡ ổ mắt.
+        - Liên hệ nhãn khoa** trước và sau mổ (thị trường, thị lực, song thị).
+        - Tụ máu ổ mắt** sau mổ là cấp cứu — mở ổ mắt giải ép ngay.
 
-* Tiêu chuẩn chẩn đoán và phân loại
-* Chỉ định điều trị nội khoa và ngoại khoa
-* Biến chứng và cách xử trí
+    === "Hay hỏi"
 
-### Dễ quên
+        - Chỉ định và nguyên tắc điều trị
+        - Biến chứng và cách xử trí
 
-* Các yếu tố căn nguyên hiếm gặp
-* Chẩn đoán phân biệt quan trọng
 
 ---
 
 
 ## One-Page Summary
 
-> **Tóm tắt Chương 66: Tiếp cận Nội Soi U Hốc Mắt**
->
-> Chương này bao gồm 4 mục tiêu, 0 bảng tóm tắt, và 48 nội dung lâm sàng quan trọng về tiếp cận nội soi u hốc mắt. Điểm trọng tâm: - mô tả giải phẫu nội soi của ổ mắt và các đường tiếp cận, - nắm được chỉ định giải ép và lấy u ổ mắt qua nội soi mũi.
+!!! quote "Tóm tắt Chương 66"
+    **Tiếp cận Nội Soi U Hốc Mắt** — 4 mục tiêu, 51 nội dung lâm sàng.
+    Trọng tâm: - mô tả giải phẫu nội soi của ổ mắt và các đường tiếp cận, - nắm được chỉ định giải ép và lấy u ổ mắt qua nội soi mũi.
+
 
 ---
 
@@ -309,15 +241,12 @@
 
 ## Câu hỏi tự lượng giá
 
-1. Kể tên các thành phần giải phẫu của thành trong ổ mắt.
-
-2. Chỉ định giải ép ổ mắt qua nội soi thường gặp nhất là gì?
-
-3. Mô tả kỹ thuật giải ép thành trong + sàn ổ mắt.
-
-4. Optic nerve glioma: khi nào chỉ định phẫu thuật?
-
-5. Biến chứng nặng nhất sau phẫu thuật u ổ mắt là gì?
+??? example "Câu hỏi ôn tập"
+    - 1. Kể tên các thành phần giải phẫu của thành trong ổ mắt.
+    - 2. Chỉ định giải ép ổ mắt qua nội soi thường gặp nhất là gì?
+    - 3. Mô tả kỹ thuật giải ép thành trong + sàn ổ mắt.
+    - 4. Optic nerve glioma: khi nào chỉ định phẫu thuật?
+    - 5. Biến chứng nặng nhất sau phẫu thuật u ổ mắt là gì?
 
 
 ---
@@ -325,9 +254,9 @@
 
 ## Tài liệu tham khảo
 
-- - Har-El, G. (2008). Endoscopic orbital surgery. *Otolaryngol Clin North Am*.
-- - Almeida, J.P. et al. (2015). Endoscopic endonasal approach for orbital tumors. *J Neurosurg*.
-- - Stamm, A. (2017). *Transnasal Endoscopic Skull Base and Brain Surgery*. Thieme.
+- Har-El, G. (2008). Endoscopic orbital surgery. *Otolaryngol Clin North Am*.
+- Almeida, J.P. et al. (2015). Endoscopic endonasal approach for orbital tumors. *J Neurosurg*.
+- Stamm, A. (2017). *Transnasal Endoscopic Skull Base and Brain Surgery*. Thieme.
 
 
 ---

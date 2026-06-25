@@ -12,41 +12,31 @@
 ## Mục tiêu học tập
 
 * Phân loại ba vùng clivus (trên, giữa, dưới) và đường vào tương ứng
+
 * Mô tả kỹ thuật transclival cho chordoma và các u vùng clivus
+
 * Nắm được phương pháp giải ép thân nền (brainstem decompression) qua nội soi
+
 * Biết các biến chứng và cách phòng tránh khi phẫu thuật hố sọ sau
 
----
-
-
-## Định nghĩa
-
-| Thuật ngữ | Định nghĩa |
-|-----------|------------|
-| | |
 
 ---
 
 
-## Giải phẫu
+## Dịch tễ
 
-- **Clivus**: Mặt dốc nền sọ sau, từ mép trên xương bướm (dorsum sellae) đến lỗ chẩm (foramen magnum). Gồm:
+!!! tip "Dịch tễ học"
+    - Chordoma clivus** là chỉ định hàng đầu cho transclival approach — tỷ lệ sống 5 năm 65–80%.
 
-- **Clivus trên (Upper clivus)**: Từ dorsum sellae đến ngang mức đáy ống thần kinh thị — chứa thân xương bướm
 
-- **Clivus giữa (Middle clivus)**: Từ mức Vidian nerve đến mức hầu họng — tương ứng pons
+---
 
-- **Clivus dưới (Lower clivus)**: Từ ngang mức lưỡi gà đến foramen magnum — tương ứng hành não
 
-- **Liên quan mạch máu và thần kinh**:
+## Phân loại
 
-- Động mạch nền (Basilar artery) và các nhánh (AICA, SCA, PCA)
+=== "Phân loại"
 
-- Động mạch sống (Vertebral artery) hai bên
-
-- CN III–XII đều liên quan tùy mức
-
-- Xoang tĩnh mạch đá (petrosal sinus) và xoang sàng chẩm (occipital sinus)
+    - **Khả năng cắt**: Tuỳ vào độ lan rộng — vùng trên và giữa clivus có thể cắt hoàn toàn; vùng dưới khó hơn do gần ĐM sống và các dây thần kinh sọ thấp.
 
 
 ---
@@ -54,27 +44,29 @@
 
 ## Sinh lý bệnh
 
-### Nguyên nhân
-
-### Thay đổi mô học và sinh bệnh học
-
-### Thay đổi chức năng
-
-### Triệu chứng
-
-* - **Chordoma clivus** là chỉ định hàng đầu cho transclival approach — tỷ lệ sống 5 năm 65–80%.
-
-* - **Giải ép thân nền** (ventral brainstem compression) cho basilar invagination — nội soi transclival giúp không cần mở sọ sau nguy hiểm.
-
-* - **Rò DNT sau transclival** thường xảy ra do khiếm khuyết màng cứng lớn — cần vạt NSF hoặc vạt hầu dài.
-
-### Biến chứng
+??? info "Cơ chế bệnh sinh"
+    - Mở xoang bướm rộng hai bên
+    - Tiếp cận**: Qua xoang bướm và hầu họng
+    - Biến chứng**: Tổn thương ICA, CN VI, AICA, rò DNT-mũi-hầu
+    - Tiếp cận**: Qua hầu mũi (nasopharynx) và vùng hầu họng thấp
+    - Đo SSEP (somatosensory evoked potentials) và BAER (brainstem auditory evoked responses) trong mổ
 
 
 ---
 
 
-## Dịch tễ
+## Giải phẫu
+
+??? info "Giải phẫu liên quan"
+    - Clivus**: Mặt dốc nền sọ sau, từ mép trên xương bướm (dorsum sellae) đến lỗ chẩm (foramen magnum). Gồm:
+    - Clivus trên (Upper clivus)**: Từ dorsum sellae đến ngang mức đáy ống thần kinh thị — chứa thân xương bướm
+    - Clivus giữa (Middle clivus)**: Từ mức Vidian nerve đến mức hầu họng — tương ứng pons
+    - Clivus dưới (Lower clivus)**: Từ ngang mức lưỡi gà đến foramen magnum — tương ứng hành não
+    - Liên quan mạch máu và thần kinh**:
+    - Động mạch nền (Basilar artery) và các nhánh (AICA, SCA, PCA)
+    - Động mạch sống (Vertebral artery) hai bên
+    - CN III–XII đều liên quan tùy mức
+    - Xoang tĩnh mạch đá (petrosal sinus) và xoang sàng chẩm (occipital sinus)
 
 
 ---
@@ -84,13 +76,17 @@
 
 ### Triệu chứng
 
-### Khám thực thể
+* Biến chứng**: Chảy máu basilar artery, rò DNT, thần kinh vận nhãn
 
 ### Nội soi
 
-* - **Meningioma retroclival**: Có thể kết hợp nội soi với vi phẫu (kết hợp thì trong và ngoài sọ).
+* #  Tiếp cận Nội soi Clivus và Hố sọ Sau — Ghi chú Nội trú TMH
 
-### Hình ảnh học
+* Chiến lược**: Cắt bỏ triệt để qua nội soi + proton beam therapy.
+
+* Giải ép thân nền** (ventral brainstem compression) cho basilar invagination — nội soi transclival giúp không cần mở sọ sau nguy hiểm.
+
+* Meningioma retroclival**: Có thể kết hợp nội soi với vi phẫu (kết hợp thì trong và ngoài sọ).
 
 
 ---
@@ -98,25 +94,9 @@
 
 ## Chẩn đoán
 
-### Khai thác bệnh sử
-
-### Khám lâm sàng
-
-### Nội soi
-
-### CT Scan
-
 ### MRI
 
-### Xét nghiệm
-
-### Chẩn đoán phân biệt
-
-#### Thường gặp
-
-#### Quan trọng
-
-#### Không được bỏ sót
+* Xác định vị trí hẹp nhất trên MRI trước mổ
 
 
 ---
@@ -124,17 +104,25 @@
 
 ## Điều trị
 
-### Nội khoa
-
 ### Ngoại khoa
 
-#### Chỉ định
+* Cắt bỏ sàn yên và mỏm yên sau
 
-#### Chống chỉ định
+* Mở cửa sổ màng cứng ở bể sau yên
 
-#### Biến chứng
+* Chỉ định**:
 
-### Theo dõi
+* Tạo vạt hầu (pharyngeal flap) — flap dựa cuống sau
+
+* Cắt bỏ phần xương clivus giữa, từ Vidian canal đến lỗ rách (foramen lacerum)
+
+* Chỉ định**:
+
+* Cắt bỏ vách ngăn sau
+
+* Dùng drill mở condyle chẩm và foramen magnum
+
+* Rò DNT sau transclival** thường xảy ra do khiếm khuyết màng cứng lớn — cần vạt NSF hoặc vạt hầu dài.
 
 
 ---
@@ -145,85 +133,77 @@
 ```
 [Tiếp cận Tiếp cận Nội Soi Clivus và Hố Sọ Sau]
 │
-├── Triệu chứng lâm sàng
-│   ├── Hỏi bệnh sử chi tiết
-│   └── Nội soi mũi
+├── Chẩn đoán
+│   ├── Lâm sàng: triệu chứng, cơ năng, thực thể
+│   ├── Nội soi: đánh giá vị trí và mức độ
+│   ├── CT scan nền sọ lát mỏng
+│   └── MRI: đánh giá phần mềm, màng não
 │
-├── Cận lâm sàng
-│   ├── CT Scan xoang (nếu cần)
-│   ├── MRI (nếu nghi ngờ biến chứng)
-│   └── Xét nghiệm (dị ứng, vi sinh)
+├── Xác định vị trí
+│   ├── Nội soi +/- thuốc huỳnh quang (fluorescein)
+│   ├── CT cisternography / MRI cisternography
+│   └── Xét nghiệm dịch: beta-2 transferrin, beta-trace
 │
-├── Chẩn đoán xác định
+├── Kế hoạch phẫu thuật
+│   ├── Lựa chọn đường tiếp cận nội soi
+│   ├── Dự kiến mức vá: vạt địa phương / vạt cuống mạch
+│   └── Dẫn lưu thắt lưng (nếu nguy cơ cao)
 │
-└── Điều trị
-    ├── Bước 1: Nội khoa (thuốc, rửa mũi)
-    ├── Bước 2: Ngoại khoa (FESS)
-    └── Bước 3: Theo dõi và tái khám
+├── Xử trí
+│   ├── PT nội soi vá dò / cắt bỏ u
+│   ├── Tái tạo nền sọ: NSF, mỡ, fascia
+│   └── Kiểm soát áp lực nội sọ
+│
+└── Hậu phẫu
+    ├── Theo dõi tái phát: nội soi, beta-2 transferrin
+    ├── Tái khám định kỳ
+    └── Phát hiện và xử trí biến chứng muộn
 ```
-
----
-
-
-## Bảng quan trọng
-
-| Mục | Nội dung |
-|-----|----------|
-| | |
 
 ---
 
 
 ## Clinical Pearls
 
-* - **Chia clivus làm 3 vùng** quyết định hướng tiếp cận và giới hạn an toàn.
-* - **ICA đoạn petrous luôn nằm giới hạn bên** khi mở clivus giữa — không được mở xương quá bên.
-* - **CN VI** là dây dễ tổn thương nhất trong transclival giữa vì nó chạy tự do trong bể DNT.
-* - **Dẫn lưu thắt lưng** thường được đặt sau khi vá hố sọ sau.
-* - **Theo dõi NV (não thất) và áp lực nội sọ** nếu có rò DNT lớn.
+!!! tip "Clinical Pearls"
+    - Chia clivus làm 3 vùng** quyết định hướng tiếp cận và giới hạn an toàn.
+    - ICA đoạn petrous luôn nằm giới hạn bên** khi mở clivus giữa — không được mở xương quá bên.
+    - CN VI** là dây dễ tổn thương nhất trong transclival giữa vì nó chạy tự do trong bể DNT.
+    - Dẫn lưu thắt lưng** thường được đặt sau khi vá hố sọ sau.
+    - Theo dõi NV (não thất) và áp lực nội sọ** nếu có rò DNT lớn.
 
----
-
-
-## Những sai lầm thường gặp
-
-* Chẩn đoán muộn do không nội soi mũi
-* Lạm dụng CT Scan không có chỉ định
-* Điều trị kháng sinh không đủ liều hoặc kháng sinh không phù hợp
-* Không đánh giá các yếu tố căn nguyên (dị ứng, miễn dịch, nấm)
 
 ---
 
 
 ## Điểm thi nội trú
 
-### Cần nhớ
+!!! abstract "Điểm thi nội trú"
 
-* - **Chia clivus làm 3 vùng** quyết định hướng tiếp cận và giới hạn an toàn.
-* - **ICA đoạn petrous luôn nằm giới hạn bên** khi mở clivus giữa — không được mở xương quá bên.
-* - **CN VI** là dây dễ tổn thương nhất trong transclival giữa vì nó chạy tự do trong bể DNT.
-* - **Dẫn lưu thắt lưng** thường được đặt sau khi vá hố sọ sau.
-* - **Theo dõi NV (não thất) và áp lực nội sọ** nếu có rò DNT lớn.
+    === "Cần nhớ"
 
-### Hay hỏi
+        - Chia clivus làm 3 vùng** quyết định hướng tiếp cận và giới hạn an toàn.
+        - ICA đoạn petrous luôn nằm giới hạn bên** khi mở clivus giữa — không được mở xương quá bên.
+        - CN VI** là dây dễ tổn thương nhất trong transclival giữa vì nó chạy tự do trong bể DNT.
+        - Dẫn lưu thắt lưng** thường được đặt sau khi vá hố sọ sau.
+        - Theo dõi NV (não thất) và áp lực nội sọ** nếu có rò DNT lớn.
+        - #  Tiếp cận Nội soi Clivus và Hố sọ Sau — Ghi chú Nội trú TMH
 
-* Tiêu chuẩn chẩn đoán và phân loại
-* Chỉ định điều trị nội khoa và ngoại khoa
-* Biến chứng và cách xử trí
+    === "Hay hỏi"
 
-### Dễ quên
+        - Chỉ định và nguyên tắc điều trị
+        - Biến chứng và cách xử trí
 
-* Các yếu tố căn nguyên hiếm gặp
-* Chẩn đoán phân biệt quan trọng
 
 ---
 
 
 ## One-Page Summary
 
-> **Tóm tắt Chương 61: Tiếp cận Nội Soi Clivus và Hố Sọ Sau**
->
-> Chương này bao gồm 4 mục tiêu, 0 bảng tóm tắt, và 9 nội dung lâm sàng quan trọng về tiếp cận nội soi clivus và hố sọ sau. Điểm trọng tâm: - phân loại ba vùng clivus (trên, giữa, dưới) và đường vào tương ứng, - mô tả kỹ thuật transclival cho chordoma và các u vùng clivus.
+!!! quote "Tóm tắt Chương 61"
+    **Tiếp cận Nội Soi Clivus và Hố Sọ Sau** — 4 mục tiêu, 48 nội dung lâm sàng.
+    Trọng tâm: - phân loại ba vùng clivus (trên, giữa, dưới) và đường vào tương ứng, - mô tả kỹ thuật transclival cho chordoma và các u vùng clivus.
+
 
 ---
 
@@ -242,15 +222,12 @@
 
 ## Câu hỏi tự lượng giá
 
-1. Phân chia clivus thành mấy vùng? Vị trí tương ứng?
-
-2. Chỉ định chính của đường vào transclival giữa là gì?
-
-3. Làm thế nào để kiểm soát ICA trong transclival?
-
-4. Tại sao chordoma clivus có tỷ lệ tái phát cao?
-
-5. Nêu các biến chứng thần kinh có thể gặp sau mổ transclival.
+??? example "Câu hỏi ôn tập"
+    - 1. Phân chia clivus thành mấy vùng? Vị trí tương ứng?
+    - 2. Chỉ định chính của đường vào transclival giữa là gì?
+    - 3. Làm thế nào để kiểm soát ICA trong transclival?
+    - 4. Tại sao chordoma clivus có tỷ lệ tái phát cao?
+    - 5. Nêu các biến chứng thần kinh có thể gặp sau mổ transclival.
 
 
 ---
@@ -258,9 +235,9 @@
 
 ## Tài liệu tham khảo
 
-- - Stippler, M. et al. (2009). Endoscopic endonasal approach for clival chordomas. *Neurosurgery*.
-- - Kassam, A. et al. (2005). Expanded endonasal approach for ventral skull base lesions. *J Neurosurg*.
-- - Frank, G. et al. (2006). The endoscopic endonasal approach to the clivus. *Neurosurg Clin N Am*.
+- Stippler, M. et al. (2009). Endoscopic endonasal approach for clival chordomas. *Neurosurgery*.
+- Kassam, A. et al. (2005). Expanded endonasal approach for ventral skull base lesions. *J Neurosurg*.
+- Frank, G. et al. (2006). The endoscopic endonasal approach to the clivus. *Neurosurg Clin N Am*.
 
 
 ---
